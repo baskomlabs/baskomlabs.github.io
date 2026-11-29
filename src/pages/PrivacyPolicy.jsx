@@ -1,6 +1,91 @@
 import { Link } from 'react-router-dom';
 
 function PrivacyPolicy({ app }) {
+  if (app === 'Copro') {
+    return (
+      <section className="active-view">
+        <div className="glass-card document-card">
+          <div className="card-header">
+            <h2>Privacy Policy - Copro</h2>
+            <Link to="/" className="close-btn btn-secondary">Back to Home</Link>
+          </div>
+          <div className="document-content">
+            <p className="meta">Effective Date: November 30, 2026 (version 2026-11) · App ID id.copro.app · <a href="#id">Bahasa Indonesia ↓</a> · <Link to="/help-copro">Help</Link></p>
+            <p><strong>Copro</strong> ("the app", "we", "our") is an office coffee pre-order service operated by BaskomLabs, available as an Android app and a web app (copro.baskom.fun). You order for the next working day, pay with QRIS and pick up at an office pickup point.</p>
+            <p><strong>In short:</strong> we keep only what is needed to take, pay for and hand over your order. No ads, no third-party analytics, and you can delete your account from the app at any time.</p>
+
+            <h3>1. Data we collect</h3>
+            <ul>
+              <li><strong>Account</strong>: your email (used to sign in with a one-time code), your name, and optionally your phone number. The phone number lets the cashier add stamps to your card and grants the welcome stamps once per number.</li>
+              <li><strong>Orders</strong>: items, pickup date and pickup point, order status, stamps, vouchers and coffee credit.</li>
+              <li><strong>Payments</strong>: amount, QRIS reference and payment status. You pay in your own banking or e-wallet app; we never see your bank account, card or e-wallet balance.</li>
+              <li><strong>Device</strong>: a notification token (Firebase Cloud Messaging on Android, Web Push in the browser) so we can tell you when payment is received and your order is ready.</li>
+              <li><strong>In-app activity</strong>: simple first-party events (for example "order placed") stored with your account to run and improve the service. They are not shared with analytics or advertising companies.</li>
+            </ul>
+
+            <h3>2. What we never collect</h3>
+            <p>Location, contacts, photos, files, banking credentials, or your payment app's data.</p>
+
+            <h3>3. Where data is stored and who processes it</h3>
+            <ul>
+              <li><strong>Cloudflare</strong> (Workers, D1 and Pages) hosts the server, database and web app.</li>
+              <li><strong>Flash Mobile / MotionPay</strong> (QRIS acquirer) creates the QRIS code and confirms payment status.</li>
+              <li><strong>Resend</strong> delivers sign-in and account emails.</li>
+              <li><strong>Google Firebase Cloud Messaging</strong> and browser push services deliver notifications.</li>
+            </ul>
+            <p>We do not sell personal data and do not share it for advertising. All connections use HTTPS.</p>
+
+            <h3>4. Retention and deletion</h3>
+            <div className="alert-box">
+              <strong>How to delete your account:</strong><br/>
+              Open the app &gt; <strong>Profil</strong> &gt; <strong>Akun</strong> &gt; <strong>Hapus akun</strong> and confirm with the code sent to your email. Your email, name, phone number, stamps, vouchers, coffee credit and notification tokens are deleted. Past orders and payments are kept without your identity for financial records. A record that a phone number already received the welcome stamps is kept so the bonus is given only once. You can also email us to request deletion.
+            </div>
+
+            <h3>5. Changes and contact</h3>
+            <p>If this policy changes, we update this page and its effective date before the change takes effect. Email: <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a></p>
+
+            <hr id="id" style={{ margin: '3rem 0', opacity: 0.2 }} />
+
+            <h3>Kebijakan Privasi Copro (Bahasa Indonesia)</h3>
+            <p className="meta">Berlaku sejak 30 November 2026 (versi 2026-11) · <Link to="/help-copro">Bantuan</Link></p>
+            <p><strong>Copro</strong> adalah layanan pre-order kopi kantor yang dikelola BaskomLabs, tersedia sebagai aplikasi Android dan aplikasi web (copro.baskom.fun). Kamu memesan untuk hari kerja berikutnya, membayar dengan QRIS, dan mengambil pesanan di titik ambil kantor.</p>
+            <p><strong>Singkatnya:</strong> kami hanya menyimpan yang dibutuhkan untuk menerima, membayar, dan menyerahkan pesananmu. Tanpa iklan, tanpa analitik pihak ketiga, dan akun bisa kamu hapus dari aplikasi kapan saja.</p>
+
+            <h3>1. Data yang kami ambil</h3>
+            <ul>
+              <li><strong>Akun</strong>: email (untuk masuk dengan kode sekali pakai), nama, dan nomor HP bila kamu mengisinya. Nomor HP dipakai kasir untuk menambah stempel dan memberi stempel sambutan sekali per nomor.</li>
+              <li><strong>Pesanan</strong>: menu, tanggal dan titik ambil, status pesanan, stempel, voucher, dan jatah kopi.</li>
+              <li><strong>Pembayaran</strong>: nominal, referensi QRIS, dan status pembayaran. Kamu membayar di aplikasi bank atau e-wallet sendiri; kami tidak pernah melihat rekening, kartu, atau saldo e-wallet kamu.</li>
+              <li><strong>Perangkat</strong>: token notifikasi (Firebase Cloud Messaging di Android, Web Push di browser) agar kami bisa mengabari saat pembayaran diterima dan pesanan siap.</li>
+              <li><strong>Aktivitas di aplikasi</strong>: catatan peristiwa sederhana milik kami sendiri (misalnya "pesanan dibuat") yang tersimpan bersama akunmu untuk menjalankan dan memperbaiki layanan. Tidak dibagikan ke perusahaan analitik atau iklan.</li>
+            </ul>
+
+            <h3>2. Yang tidak pernah kami ambil</h3>
+            <p>Lokasi, kontak, foto, berkas, data login bank, atau data aplikasi pembayaranmu.</p>
+
+            <h3>3. Tempat penyimpanan dan pemroses data</h3>
+            <ul>
+              <li><strong>Cloudflare</strong> (Workers, D1, dan Pages) menjadi tempat server, basis data, dan aplikasi web.</li>
+              <li><strong>Flash Mobile / MotionPay</strong> (acquirer QRIS) membuat kode QRIS dan memastikan status pembayaran.</li>
+              <li><strong>Resend</strong> mengirim email masuk dan email akun.</li>
+              <li><strong>Google Firebase Cloud Messaging</strong> dan layanan push browser mengirim notifikasi.</li>
+            </ul>
+            <p>Kami tidak menjual data pribadi dan tidak membagikannya untuk iklan. Semua koneksi memakai HTTPS.</p>
+
+            <h3>4. Masa simpan dan penghapusan</h3>
+            <div className="alert-box">
+              <strong>Cara menghapus akun:</strong><br/>
+              Buka aplikasi &gt; <strong>Profil</strong> &gt; <strong>Akun</strong> &gt; <strong>Hapus akun</strong>, lalu konfirmasi dengan kode dari email. Email, nama, nomor HP, stempel, voucher, jatah kopi, dan token notifikasi dihapus. Riwayat pesanan dan pembayaran tetap disimpan tanpa identitasmu untuk catatan keuangan. Catatan bahwa sebuah nomor HP sudah menerima stempel sambutan tetap disimpan agar bonus hanya diberikan sekali. Kamu juga bisa meminta penghapusan lewat email.
+            </div>
+
+            <h3>5. Perubahan dan kontak</h3>
+            <p>Jika kebijakan ini berubah, kami memperbarui halaman ini beserta tanggal berlakunya sebelum perubahan diterapkan. Email: <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a></p>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   if (app === 'Jaganak') {
     return (
       <section className="active-view">

@@ -13,6 +13,7 @@ const HadithDiscovery = lazy(() => import('./pages/learning/HadithDiscovery'));
 const OpenSource = lazy(() => import('./pages/OpenSource'));
 const KaptenDigital = lazy(() => import('./pages/talks/KaptenDigital'));
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy'));
+const CoproHelp = lazy(() => import('./pages/CoproHelp'));
 const TermsOfService = lazy(() => import('./pages/TermsOfService'));
 const AppPage = lazy(() => import('./pages/AppPage'));
 const LearningHub = lazy(() => import('./pages/learning/LearningHub'));
@@ -104,6 +105,8 @@ function App() {
               <Route path="/privacy-policy-qurandiscovery" element={<PrivacyPolicy app="Quran Discovery" />} />
               <Route path="/privacy-policy-hadithdiscovery" element={<PrivacyPolicy app="Hadith Discovery" />} />
               <Route path="/privacy-policy-jaganak" element={<PrivacyPolicy app="Jaganak" />} />
+              <Route path="/privacy-policy-copro" element={<PrivacyPolicy app="Copro" />} />
+              <Route path="/help-copro" element={<CoproHelp />} />
               
               {/* Learning Routes */}
               <Route path="/learning" element={<LearningHub />} />

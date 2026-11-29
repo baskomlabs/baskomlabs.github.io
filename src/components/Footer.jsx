@@ -12,6 +12,7 @@ const POLICIES = [
   // { app: 'Bensy', privacy: '/privacy-policy-bensy', tos: '/tos-bensy' },
   { app: 'Quran Discovery', privacy: '/privacy-policy-qurandiscovery' },
   { app: 'Hadith Discovery', privacy: '/privacy-policy-hadithdiscovery' },
+  { app: 'Copro', privacy: '/privacy-policy-copro', help: '/help-copro' },
 ];
 
 function Footer() {
@@ -61,6 +62,12 @@ function Footer() {
                 )}
                 <span className="footer-app-links">
                   <Link to={p.privacy} className="footer-link">{t('footer.privacy')}</Link>
+                  {p.help && (
+                    <>
+                      <span className="footer-sep" aria-hidden="true">·</span>
+                      <Link to={p.help} className="footer-link">{t('footer.help')}</Link>
+                    </>
+                  )}
                   {p.tos && (
                     <>
                       <span className="footer-sep" aria-hidden="true">·</span>
