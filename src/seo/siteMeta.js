@@ -520,6 +520,22 @@ export const ROUTES = [
     desc_en: 'Privacy policy for Jaganak, the parental companion app: what data it collects, how long it is kept, and how to delete it.',
   },
   {
+    path: '/privacy-policy-copro',
+    priority: 0.4,
+    title_id: `Kebijakan Privasi Copro${L}`,
+    title_en: `Copro Privacy Policy${L}`,
+    desc_id: 'Kebijakan privasi Copro, pre-order kopi kantor dengan QRIS: data yang disimpan, pemroses data, dan cara menghapus akun.',
+    desc_en: 'Privacy policy for Copro, office coffee pre-order with QRIS: what data it keeps, who processes it, and how to delete your account.',
+  },
+  {
+    path: '/help-copro',
+    priority: 0.3,
+    title_id: `Bantuan Copro${L}`,
+    title_en: `Copro Help${L}`,
+    desc_id: 'Bantuan Copro: cara memesan, membayar dengan QRIS, cek status pembayaran, kartu stempel, dan menghapus akun.',
+    desc_en: 'Copro help: ordering, paying with QRIS, checking payment status, the stamp card, and deleting your account.',
+  },
+  {
     path: '/privacy-policy-bensy',
     hidden: true, // Bensy hidden for now: out of the sitemap, page still served
     priority: 0.4,
