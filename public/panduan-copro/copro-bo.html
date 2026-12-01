@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan Copro Backoffice</title>
+<meta name="description" content="Cara memakai Copro Backoffice: pesanan, produksi, titik ambil, kasir, menu, promosi, dan laporan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%2316110e%22/%3E%3Cg%20transform%3D%22translate%289.6%209.6%29%20scale%28.6%29%22%20color%3D%22%23ead9bd%22%3E%3Cellipse%20cx%3D%2225%22%20cy%3D%2221%22%20rx%3D%2215%22%20ry%3D%2211%22%20transform%3D%22rotate%28-18%2025%2021%29%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%223.4%22/%3E%3Cpath%20d%3D%22M12%2027c7-1%2014-7%2025-12%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M16%2038c6%202%2013%200%2017-4%22%20fill%3D%22none%22%20stroke%3D%22currentColor%22%20stroke-width%3D%223.4%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>:root {
+  --paper: #f2ece1; --paper-2: #e8dfd0; --card: #fbf7ef;
+  --ink: #16110e; --ink-2: #5f534a; --rule: rgba(22, 17, 14, .14); --rule-2: rgba(22, 17, 14, .32);
+  --espresso: #241812; --crema: #ead9bd; --aren: #c4862a; --aren-deep: #8f5d14; --cherry: #cf4527; --cherry-ink: #a93518; --leaf: #3f6b4a;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --body: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.6 var(--body); -webkit-text-size-adjust: 100%; }
+a { color: var(--ink); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+a:hover { color: var(--aren-deep); }
+:focus-visible { outline: 2.5px solid var(--aren); outline-offset: 2px; border-radius: 4px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; letter-spacing: -.01em; line-height: 1.15; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(34px, 6vw, 56px); }
+h2 { font-size: clamp(26px, 3.6vw, 34px); }
+h3 { font-size: 19px; }
+p { margin: 0; text-wrap: pretty; }
+.mono { font: 500 11.5px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+/* kepala */
+.top { border-bottom: 1px solid var(--rule); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 600 14px/1 var(--mono); letter-spacing: .32em; }
+.brand svg { width: 26px; height: 26px; }
+.brand small { font: 500 10px/1 var(--mono); letter-spacing: .14em; padding: 4px 6px; border: 1px solid var(--rule-2); border-radius: 4px; }
+.switch { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--paper-2); }
+.switch a { padding: 7px 14px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 14px; white-space: nowrap; }
+.switch a[aria-current] { background: var(--ink); color: var(--paper); }
+
+.hero { padding: 56px 0 40px; border-bottom: 1px solid var(--rule); }
+.hero .wrap { display: grid; gap: 20px; }
+.hero p.lead { font-size: 18px; color: var(--ink-2); max-width: 62ch; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0; margin-top: 12px; border-top: 1px solid var(--ink); }
+.facts div { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--rule); }
+.facts b { display: block; font: 600 22px/1.2 var(--display); }
+.facts span { font-size: 14px; color: var(--ink-2); }
+
+/* tata letak isi */
+.body { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; padding: 40px 0 80px; }
+.toc { position: sticky; top: 24px; align-self: start; display: grid; gap: 2px; }
+.toc .mono { margin-bottom: 8px; }
+.toc a { display: flex; gap: 10px; padding: 7px 10px; border-radius: 8px; text-decoration: none; font-size: 14.5px; color: var(--ink-2); }
+.toc a span { font: 500 11px/1.9 var(--mono); color: var(--aren-deep); }
+.toc a:hover, .toc a.on { background: var(--paper-2); color: var(--ink); }
+@media (max-width: 900px) {
+  .body { grid-template-columns: 1fr; gap: 24px; padding-top: 24px; }
+  .toc { position: static; display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; scrollbar-width: none; }
+  .toc .mono { display: none; }
+  .toc a { flex: none; background: var(--card); box-shadow: inset 0 0 0 1px var(--rule); }
+}
+
+section.bab { padding: 40px 0; border-top: 1px solid var(--rule); display: grid; gap: 20px; }
+section.bab:first-child { border-top: 0; padding-top: 0; }
+.bab-h { display: grid; gap: 8px; }
+.bab-h p { color: var(--ink-2); max-width: 64ch; }
+.duo { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 32px; align-items: start; }
+.duo.wide { grid-template-columns: 1fr; }
+@media (max-width: 720px) { .duo { grid-template-columns: 1fr; } }
+
+/* video */
+figure.vid { margin: 0; display: grid; gap: 10px; }
+.duo:not(.wide) figure.vid { max-width: 300px; justify-self: center; width: 100%; }
+.frame { border-radius: 30px; padding: 8px; background: var(--espresso); box-shadow: 0 1px 0 rgba(255,255,255,.06) inset; }
+.frame video { display: block; width: 100%; height: auto; border-radius: 22px; background: var(--espresso); }
+.wide .frame { border-radius: 14px; padding: 6px; }
+.wide .frame video { border-radius: 9px; }
+figcaption { display: flex; flex-wrap: wrap; gap: 6px; }
+.chap { border: 0; background: var(--card); box-shadow: inset 0 0 0 1px var(--rule); color: var(--ink); border-radius: 999px; padding: 6px 11px 6px 9px; font: 500 13px/1.25 var(--body); cursor: pointer; text-align: left; display: inline-flex; gap: 7px; align-items: baseline; min-height: 32px; }
+.chap time { font: 500 11px/1 var(--mono); color: var(--aren-deep); }
+.chap:hover { box-shadow: inset 0 0 0 1px var(--rule-2); }
+.chap.on { background: var(--ink); color: var(--paper); box-shadow: none; }
+.chap.on time { color: var(--crema); }
+.dl { font-size: 13px; color: var(--ink-2); }
+
+/* langkah */
+ol.steps { list-style: none; margin: 0; padding: 0; counter-reset: s; display: grid; gap: 0; }
+ol.steps li { counter-increment: s; display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 12px 0; border-top: 1px solid var(--rule); }
+ol.steps li:first-child { border-top: 1px solid var(--ink); }
+ol.steps li::before { content: counter(s, decimal-leading-zero); font: 500 12px/1.9 var(--mono); color: var(--aren-deep); }
+ol.steps b { font-weight: 600; }
+.ui { font: 600 .92em/1 var(--body); background: var(--card); box-shadow: inset 0 0 0 1px var(--rule-2); padding: 2px 7px; border-radius: 6px; white-space: nowrap; }
+.note { border-left: 2px solid var(--aren); padding: 4px 0 4px 14px; font-size: 14.5px; color: var(--ink-2); }
+.note.cherry { border-color: var(--cherry); }
+.note b { color: var(--ink); }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card { background: var(--card); border-radius: 14px; box-shadow: inset 0 0 0 1px var(--rule); padding: 18px; display: grid; gap: 10px; align-content: start; }
+.card ol { margin: 0; padding-left: 20px; display: grid; gap: 4px; font-size: 15px; }
+
+table.kv { width: 100%; border-collapse: collapse; font-size: 15px; }
+table.kv th, table.kv td { text-align: left; padding: 10px 12px 10px 0; border-top: 1px solid var(--rule); vertical-align: top; }
+table.kv thead th { border-top: 1px solid var(--ink); font: 500 11px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--ink-2); }
+table.kv td:first-child { font-weight: 600; white-space: nowrap; }
+.scroll-x { overflow-x: auto; }
+
+details.faq { border-top: 1px solid var(--rule); padding: 4px 0; }
+details.faq:last-of-type { border-bottom: 1px solid var(--rule); }
+details.faq summary { cursor: pointer; padding: 12px 0; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+details.faq summary::-webkit-details-marker { display: none; }
+details.faq summary::after { content: "+"; font: 500 18px/1 var(--mono); color: var(--aren-deep); }
+details.faq[open] summary::after { content: "–"; }
+details.faq p { padding: 0 0 14px; color: var(--ink-2); max-width: 70ch; }
+
+footer { border-top: 1px solid var(--rule); padding: 28px 0 40px; font-size: 14px; color: var(--ink-2); }
+footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+@media print { .toc, .switch, figure.vid { display: none; } .body { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="25" cy="21" rx="15" ry="11" transform="rotate(-18 25 21)" fill="none" stroke="currentColor" stroke-width="3.4"/><path d="M12 27c7-1 14-7 25-12" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/><path d="M16 38c6 2 13 0 17-4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg> COPRO <small>BO</small></a>
+    <nav class="switch" aria-label="Pilih panduan">
+      <a href="copro.html">Pelanggan</a>
+      <a href="copro-bo.html" aria-current="page">Backoffice</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="mono">Panduan pemakaian · Backoffice tim · Desember 2026</span>
+    <h1>Dari pre-order<br>sampai botol diambil.</h1>
+    <p class="lead">Copro Backoffice (<a href="https://copro-bo.baskom.fun">copro-bo.baskom.fun</a>) dipakai tim untuk memantau pesanan, merencanakan produksi, menyerahkan botol di titik ambil, berjualan walk-in, mengatur menu, dan mengirim promosi. Menu yang tampil mengikuti peran masing-masing.</p>
+    <div class="facts">
+      <div><b>Pemilik</b><span>Semua menu, termasuk menu, laporan, promosi, dan tim</span></div>
+      <div><b>Kasir</b><span>Pesanan, titik ambil, kasir walk-in, pelanggan</span></div>
+      <div><b>Produksi</b><span>Rencana produksi, batch, bahan &amp; stok</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap body">
+  <nav class="toc" aria-label="Daftar isi">
+    <span class="mono">Daftar isi</span>
+    <a href="#harian"><span>00</span>Ritme harian</a>
+    <a href="#masuk"><span>01</span>Masuk</a>
+    <a href="#dasbor"><span>02</span>Dasbor &amp; pesanan</a>
+    <a href="#produksi"><span>03</span>Produksi &amp; batch</a>
+    <a href="#ambil"><span>04</span>Titik ambil</a>
+    <a href="#kasir"><span>05</span>Kasir walk-in</a>
+    <a href="#menu"><span>06</span>Menu &amp; foto</a>
+    <a href="#promosi"><span>07</span>Promosi email</a>
+    <a href="#lainnya"><span>08</span>Laporan &amp; tim</a>
+    <a href="#pasang"><span>09</span>Pasang &amp; notifikasi</a>
+  </nav>
+
+  <main>
+    <section class="bab" id="harian">
+      <div class="bab-h">
+        <span class="mono">00 · Ritme harian</span>
+        <h2>Satu hari kerja Copro</h2>
+        <p>Urutan kerja yang disarankan. Notifikasi Backoffice mengingatkan langkah yang terlewat.</p>
+      </div>
+      <div class="scroll-x">
+        <table class="kv">
+          <thead><tr><th>Waktu</th><th>Siapa</th><th>Kegiatan</th></tr></thead>
+          <tbody>
+            <tr><td>21.00 (H-1)</td><td>Sistem</td><td>Pre-order ditutup. Rencana produksi hari berikutnya dibuat dan dikunci otomatis.</td></tr>
+            <tr><td>Pagi</td><td>Produksi</td><td>Buka <b>Produksi</b>, siapkan bahan, racik, lalu <b>catat batch</b>.</td></tr>
+            <tr><td>Sebelum 09.00</td><td>Kasir</td><td>Taruh botol di rak titik ambil, <b>tandai titik siap</b>. Pemesan mendapat notifikasi.</td></tr>
+            <tr><td>Sepanjang hari</td><td>Kasir</td><td>Buka shift, layani walk-in, tandai pesanan yang diambil.</td></tr>
+            <tr><td>15.00</td><td>Sistem</td><td>Pemesan yang belum menekan “Sudah saya terima” diingatkan.</td></tr>
+            <tr><td>17.00 – 18.00</td><td>Kasir</td><td>Tandai sisa pesanan (diambil / tidak diambil), habiskan sisa batch, <b>tutup shift</b>.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="bab" id="masuk">
+      <div class="bab-h">
+        <span class="mono">01 · Masuk</span>
+        <h2>Masuk dengan kode WhatsApp</h2>
+        <p>Tidak ada password. Nomor WhatsApp harus sudah didaftarkan pemilik di <b>Tim &amp; audit</b>. Kalau WhatsApp sedang bermasalah, kode dikirim ke email anggota tim.</p>
+      </div>
+      <div class="duo wide">
+        <figure class="vid" data-caps="[{&quot;t&quot;: 1.3, &quot;text&quot;: &quot;Buka copro-bo.baskom.fun, isi nomor WhatsApp tim&quot;}, {&quot;t&quot;: 3.9, &quot;text&quot;: &quot;Masukkan kode 6 digit dari WhatsApp&quot;}, {&quot;t&quot;: 6.7, &quot;text&quot;: &quot;Masuk ke Dasbor. Menu di kiri mengikuti peran (pemilik, kasir, produksi)&quot;}]"><div class="frame"><video controls playsinline preload="metadata" poster="video/b1-masuk.jpg" aria-label="Video: masuk ke Backoffice"><source src="video/b1-masuk.mp4" type="video/mp4"></video></div><figcaption aria-label="Bab video"></figcaption><a class="dl" href="video/b1-masuk.mp4" download>Unduh video (MP4)</a></figure>
+        <ol class="steps">
+          <li><span>Buka <b>copro-bo.baskom.fun</b>, isi <b>Nomor WhatsApp</b>, ketuk <span class="ui">Kirim kode</span>.</span></li>
+          <li><span>Masukkan 6 digit kode dari pesan WhatsApp Copro. Jangan berikan kode ini ke siapa pun.</span></li>
+          <li><span>Selesai. Untuk keluar dari semua HP sekaligus (misalnya HP hilang), pakai <span class="ui">Keluar dari semua perangkat</span> di menu kiri bawah.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bab" id="dasbor">
+      <div class="bab-h">
+        <span class="mono">02 · Dasbor &amp; pesanan</span>
+        <h2>Pantau penjualan dan pesanan</h2>
+        <p><b>Dasbor</b> merangkum hari ini: botol terjual, omzet, laba kotor, pre-order besok, sisa/terbuang, grafik 14 hari, dan hal yang perlu tindakan. Panah di kanan atas menggeser tanggal.</p>
+      </div>
+      <div class="duo wide">
+        <figure class="vid" data-caps="[{&quot;t&quot;: 3.1, &quot;text&quot;: &quot;Dasbor: penjualan, omzet, laba kotor, dan pre-order besok&quot;}, {&quot;t&quot;: 6.2, &quot;text&quot;: &quot;Per titik ambil, stok hari ini, dan ringkasan pre-order&quot;}, {&quot;t&quot;: 11.5, &quot;text&quot;: &quot;Pesanan: saring per status, titik, kanal, atau tanggal&quot;}, {&quot;t&quot;: 13.9, &quot;text&quot;: &quot;Cari nama atau kode pesanan&quot;}, {&quot;t&quot;: 20.9, &quot;text&quot;: &quot;Detail pesanan: item, pembayaran, dan riwayat status&quot;}]"><div class="frame"><video controls playsinline preload="metadata" poster="video/b2-dasbor.jpg" aria-label="Video: dasbor dan daftar pesanan"><source src="video/b2-dasbor.mp4" type="video/mp4"></video></div><figcaption aria-label="Bab video"></figcaption><a class="dl" href="video/b2-dasbor.mp4" download>Unduh video (MP4)</a></figure>
+        <ol class="steps">
+          <li><span>Buka <span class="ui">Pesanan &amp; titik ambil</span>. Pilih <span class="ui">Kemarin</span>, <span class="ui">Hari ini</span>, atau tanggal pre-order.</span></li>
+          <li><span>Saring per status (Menunggu bayar, Belum siap, Siap diambil, Diterima, Tidak diambil, Jatah kopi), titik, kanal, atau tanggal.</span></li>
+          <li><span>Cari nama, kode, atau lantai. Klik baris untuk melihat item, pembayaran, dan riwayat status.</span></li>
+          <li><span>Centang beberapa pesanan untuk aksi massal: <span class="ui">Tandai diambil</span> atau <span class="ui">Batalkan → jatah kopi</span> (pemilik).</span></li>
+        </ol>
+      </div>
+      <p class="note cherry"><b>Membatalkan pesanan berbayar</b> mengubahnya menjadi jatah kopi 30 hari untuk pelanggan, bukan uang kembali. Pelanggan mendapat notifikasi.</p>
+    </section>
+
+    <section class="bab" id="produksi">
+      <div class="bab-h">
+        <span class="mono">03 · Produksi &amp; batch</span>
+        <h2>Rencana produksi dan catat batch</h2>
+        <p>Rencana = pre-order + cadangan walk-in. Kebutuhan bahan dihitung dari resep tiap menu dikali jumlah botol, lalu dibandingkan dengan stok.</p>
+      </div>
+      <div class="duo wide">
+        <figure class="vid" data-caps="[{&quot;t&quot;: 2.0, &quot;text&quot;: &quot;Produksi: rencana botol per varian dan bahan yang dibutuhkan&quot;}, {&quot;t&quot;: 5.0, &quot;text&quot;: &quot;Kebutuhan bahan dihitung dari resep × jumlah botol&quot;}, {&quot;t&quot;: 8.2, &quot;text&quot;: &quot;Setelah meracik, catat batch&quot;}, {&quot;t&quot;: 10.6, &quot;text&quot;: &quot;Pilih varian dan jumlah botol&quot;}, {&quot;t&quot;: 15.6, &quot;text&quot;: &quot;Batch tercatat; stok bahan berkurang otomatis&quot;}]"><div class="frame"><video controls playsinline preload="metadata" poster="video/b3-produksi.jpg" aria-label="Video: rencana produksi dan mencatat batch"><source src="video/b3-produksi.mp4" type="video/mp4"></video></div><figcaption aria-label="Bab video"></figcaption><a class="dl" href="video/b3-produksi.mp4" download>Unduh video (MP4)</a></figure>
+        <ol class="steps">
+          <li><span>Buka <span class="ui">Produksi</span>. Pilih hari ini atau besok. Rencana dikunci otomatis pukul 21.00; pemilik bisa <span class="ui">Kunci rencana sekarang</span> dan mengatur <b>cadangan walk-in</b>.</span></li>
+          <li><span>Cek tabel <b>Bahan</b>: kolom <b>Kurang</b> menandai bahan yang perlu dibeli. Pembelian dicatat di <span class="ui">Bahan &amp; HPP</span>.</span></li>
+          <li><span>Setelah meracik, klik <span class="ui">Tambah batch</span>, pilih varian, isi jumlah botol, <span class="ui">Simpan</span>. Stok bahan berkurang otomatis sesuai resep.</span></li>
+          <li><span>Botol yang terbuang dicatat di batch yang sama beserta alasannya, supaya laporan sisa/terbuang akurat. Batch kedaluwarsa pukul 06.00 hari berikutnya.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bab" id="ambil">
+      <div class="bab-h">
+        <span class="mono">04 · Titik ambil</span>
+        <h2>Tandai siap, lalu serahkan</h2>
+        <p>Halaman <b>Titik ambil</b> menunjukkan progres tiap titik: jumlah pesanan, yang belum siap, dan yang sudah selesai.</p>
+      </div>
+      <div class="duo wide">
+        <figure class="vid" data-caps="[{&quot;t&quot;: 2.0, &quot;text&quot;: &quot;Titik ambil: progres tiap titik hari ini&quot;}, {&quot;t&quot;: 6.4, &quot;text&quot;: &quot;Botol sudah di rak? Tandai titik siap&quot;}, {&quot;t&quot;: 8.3, &quot;text&quot;: &quot;Pemesan langsung dapat notifikasi \&quot;siap diambil\&quot;&quot;}, {&quot;t&quot;: 11.5, &quot;text&quot;: &quot;Saat pelanggan mengambil, centang lalu tandai diambil&quot;}, {&quot;t&quot;: 15.0, &quot;text&quot;: &quot;Stempel masuk ke kartu pelanggan otomatis&quot;}]"><div class="frame"><video controls playsinline preload="metadata" poster="video/b4-ambil.jpg" aria-label="Video: menandai titik siap dan pesanan diambil"><source src="video/b4-ambil.mp4" type="video/mp4"></video></div><figcaption aria-label="Bab video"></figcaption><a class="dl" href="video/b4-ambil.mp4" download>Unduh video (MP4)</a></figure>
+        <ol class="steps">
+          <li><span>Buka titik ambil. Cetak label botol lewat ikon printer bila perlu.</span></li>
+          <li><span>Setelah botol tertata di rak, klik <span class="ui">Tandai titik siap + kirim notifikasi</span> lalu konfirmasi. Semua pemesan di titik itu mendapat notifikasi “siap diambil”. Langkah ini tidak bisa dibatalkan.</span></li>
+          <li><span>Saat pelanggan mengambil tanpa menekan tombol di HP-nya, centang namanya lalu <span class="ui">Tandai diambil</span>. Stempel masuk ke kartunya.</span></li>
+          <li><span>Di akhir hari: <span class="ui">Semua diambil</span> atau <span class="ui">Sisanya tidak diambil</span>. Pesanan tidak diambil tidak mendapat stempel.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bab" id="kasir">
+      <div class="bab-h">
+        <span class="mono">05 · Kasir walk-in</span>
+        <h2>Jual langsung dan tutup shift</h2>
+        <p>Kasir menjual sisa stok batch hari ini ke pembeli yang datang langsung, dengan QRIS atau tunai. Pembeli yang punya akun Copro tetap bisa mendapat stempel.</p>
+      </div>
+      <div class="duo wide">
+        <figure class="vid" data-caps="[{&quot;t&quot;: 3.0, &quot;text&quot;: &quot;Kasir: buka shift di awal jaga&quot;}, {&quot;t&quot;: 4.0, &quot;text&quot;: &quot;Jual walk-in: pilih varian dan jumlah&quot;}, {&quot;t&quot;: 7.1, &quot;text&quot;: &quot;Isi nomor HP pelanggan supaya dapat stempel (opsional)&quot;}, {&quot;t&quot;: 11.0, &quot;text&quot;: &quot;Pilih metode bayar: QRIS atau tunai&quot;}, {&quot;t&quot;: 17.1, &quot;text&quot;: &quot;Transaksi tersimpan. Di akhir jaga: Tutup shift dan hitung laci&quot;}]"><div class="frame"><video controls playsinline preload="metadata" poster="video/b5-kasir.jpg" aria-label="Video: membuka shift dan transaksi walk-in tunai"><source src="video/b5-kasir.mp4" type="video/mp4"></video></div><figcaption aria-label="Bab video"></figcaption><a class="dl" href="video/b5-kasir.mp4" download>Unduh video (MP4)</a></figure>
+        <ol class="steps">
+          <li><span>Klik <span class="ui">Buka shift</span> di awal jaga.</span></li>
+          <li><span>Tambah varian dan jumlah botol. Sisa stok walk-in tampil di tiap varian.</span></li>
+          <li><span>Opsional: isi nomor HP pelanggan atau scan QR akunnya, klik <span class="ui">Cari</span>, supaya stempel masuk atau vouchernya bisa dipakai.</span></li>
+          <li><span>Pilih <span class="ui">QRIS</span> (pembeli scan dari layar) atau <span class="ui">Tunai</span> (isi uang diterima untuk melihat kembalian), lalu selesaikan.</span></li>
+          <li><span>Di akhir jaga: <span class="ui">Tutup shift</span>, isi tunai yang dihitung di laci. Bila ada selisih, penjelasannya wajib diisi.</span></li>
+        </ol>
+      </div>
+      <p class="note">Kolom <b>Cari nama pemesan atau kode</b> di halaman Kasir juga dipakai untuk menyerahkan pesanan pre-order: cari, lalu <span class="ui">Tandai diambil</span>.</p>
+    </section>
+
+    <section class="bab" id="menu">
+      <div class="bab-h">
+        <span class="mono">06 · Menu &amp; foto</span>
+        <h2>Atur menu, kuota, dan foto produk</h2>
+        <p>Halaman <b>Menu, kuota, loyalitas</b> (pemilik) berisi menu, titik ambil, hari libur, dan pengaturan seperti batas pesan, maksimal botol, dan masa berlaku voucher.</p>
+      </div>
+      <div class="duo wide">
+        <figure class="vid" data-caps="[{&quot;t&quot;: 2.5, &quot;text&quot;: &quot;Menu: harga, kuota harian, dan foto tiap varian&quot;}, {&quot;t&quot;: 5.1, &quot;text&quot;: &quot;Buka menu untuk mengubah&quot;}, {&quot;t&quot;: 7.2, &quot;text&quot;: &quot;Unggah foto produk sendiri&quot;}, {&quot;t&quot;: 10.0, &quot;text&quot;: &quot;Studio foto: seret untuk geser, slider untuk zoom&quot;}, {&quot;t&quot;: 12.2, &quot;text&quot;: &quot;Pilih latar Kertas atau Espresso, cek pratinjau di HP&quot;}, {&quot;t&quot;: 16.5, &quot;text&quot;: &quot;Ikuti panduan foto, lalu \&quot;Pakai foto ini\&quot;&quot;}, {&quot;t&quot;: 20.3, &quot;text&quot;: &quot;Foto disimpan otomatis 800×1000 WebP ≤300 KB. Tekan Simpan.&quot;}]"><div class="frame"><video controls playsinline preload="metadata" poster="video/b6-menu.jpg" aria-label="Video: mengubah menu dan mengunggah foto lewat studio foto"><source src="video/b6-menu.mp4" type="video/mp4"></video></div><figcaption aria-label="Bab video"></figcaption><a class="dl" href="video/b6-menu.mp4" download>Unduh video (MP4)</a></figure>
+        <ol class="steps">
+          <li><span>Klik <span class="ui">Tambah menu</span> untuk varian baru, atau buka menu yang ada untuk mengubah nama, harga, ukuran, kuota harian, resep, dan status aktif.</span></li>
+          <li><span>Pilih foto. <b>Studio foto</b> terbuka: seret untuk menggeser, slider untuk zoom, pilih latar <b>Kertas</b> atau <b>Espresso</b>, dan cek pratinjau “Rak HP” serta “Detail &amp; desktop”.</span></li>
+          <li><span>Klik <span class="ui">Pakai foto ini</span>, lalu <span class="ui">Simpan</span>. Foto disimpan otomatis 800×1000 px (4:5), WebP, paling besar 300 KB.</span></li>
+        </ol>
+      </div>
+      <div class="card">
+        <span class="mono">Panduan foto Copro</span>
+        <ol>
+          <li>Satu botol, tegak, di tengah. Dasar botol menyentuh garis bawah, tutup tidak melewati garis atas.</li>
+          <li>Latar polos krem/kertas atau gelap espresso, dan pilih latar yang sama di studio supaya pinggirnya menyatu.</li>
+          <li>Cahaya alami dari samping, tanpa kilat kamera dan tanpa filter.</li>
+          <li>Tanpa teks, harga, logo lain, stiker, atau tangan.</li>
+          <li>Foto asli minimal 1000 px di sisi pendek, difoto tegak (portrait).</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="bab" id="promosi">
+      <div class="bab-h">
+        <span class="mono">07 · Promosi email</span>
+        <h2>Kirim kampanye ke pelanggan</h2>
+        <p>Email promo hanya dikirim ke pelanggan yang <b>setuju menerima promo</b>. Setiap email punya tautan berhenti langganan sekali klik.</p>
+      </div>
+      <div class="duo wide">
+        <figure class="vid" data-caps="[{&quot;t&quot;: 2.0, &quot;text&quot;: &quot;Promosi email: hanya ke pelanggan yang setuju menerima promo&quot;}, {&quot;t&quot;: 6.0, &quot;text&quot;: &quot;Tulis subjek, judul, dan isi email&quot;}, {&quot;t&quot;: 14.9, &quot;text&quot;: &quot;Pratinjau di samping sama persis dengan email yang terkirim&quot;}, {&quot;t&quot;: 18.3, &quot;text&quot;: &quot;Pilih segmen penerima&quot;}, {&quot;t&quot;: 20.3, &quot;text&quot;: &quot;Kirim uji ke email sendiri dulu, baru kirim ke pelanggan (maks. 1 kampanye/hari)&quot;}]"><div class="frame"><video controls playsinline preload="metadata" poster="video/b7-promosi.jpg" aria-label="Video: menulis kampanye email baru"><source src="video/b7-promosi.mp4" type="video/mp4"></video></div><figcaption aria-label="Bab video"></figcaption><a class="dl" href="video/b7-promosi.mp4" download>Unduh video (MP4)</a></figure>
+        <ol class="steps">
+          <li><span>Buka <span class="ui">Promosi email</span> → <span class="ui">Kampanye baru</span>.</span></li>
+          <li><span>Isi <b>Subjek</b>, <b>Pratajuk</b> (kalimat pendek di samping subjek), <b>Judul</b>, <b>Isi</b> (teks polos; baris kosong = paragraf baru), dan opsional tombol dengan tautan https. Draf tersimpan otomatis.</span></li>
+          <li><span>Pilih segmen: semua yang setuju, aktif 30 hari, tidak pesan 30 hari lebih, atau belum pernah pesan. Jumlah penerima tampil di tiap segmen.</span></li>
+          <li><span>Klik <span class="ui">Kirim uji ke email saya</span> dan cek tampilannya.</span></li>
+          <li><span>Klik <span class="ui">Kirim ke … pelanggan</span>. Pengiriman berjalan bertahap; kemajuannya terlihat di daftar kampanye.</span></li>
+        </ol>
+      </div>
+      <p class="note cherry"><b>Batas 1 kampanye per hari.</b> Draf lain bisa disiapkan dan dikirim besok.</p>
+    </section>
+
+    <section class="bab" id="lainnya">
+      <div class="bab-h">
+        <span class="mono">08 · Laporan &amp; tim</span>
+        <h2>Pelanggan, laporan, pengumuman, notifikasi, tim</h2>
+      </div>
+      <div class="duo wide">
+        <figure class="vid" data-caps="[{&quot;t&quot;: 1.9, &quot;text&quot;: &quot;Pelanggan: riwayat, stempel, dan koreksi kartu&quot;}, {&quot;t&quot;: 6.3, &quot;text&quot;: &quot;Laporan bulanan: omzet, HPP, laba kotor; unduh CSV atau PDF&quot;}, {&quot;t&quot;: 12.4, &quot;text&quot;: &quot;Pengumuman: kabar ke semua pelanggan lewat notifikasi&quot;}, {&quot;t&quot;: 16.8, &quot;text&quot;: &quot;Notifikasi tim: pembayaran, stok, dan peringatan&quot;}, {&quot;t&quot;: 21.2, &quot;text&quot;: &quot;Tim &amp; audit: tambah anggota, atur peran, lihat jejak aksi&quot;}]"><div class="frame"><video controls playsinline preload="metadata" poster="video/b8-lainnya.jpg" aria-label="Video: halaman pelanggan, laporan, pengumuman, notifikasi, dan tim"><source src="video/b8-lainnya.mp4" type="video/mp4"></video></div><figcaption aria-label="Bab video"></figcaption><a class="dl" href="video/b8-lainnya.mp4" download>Unduh video (MP4)</a></figure>
+        <div class="scroll-x">
+          <table class="kv">
+            <thead><tr><th>Halaman</th><th>Gunanya</th></tr></thead>
+            <tbody>
+              <tr><td>Pelanggan</td><td>Cari pelanggan, lihat riwayat dan Kartu Sprint. Koreksi stempel wajib disertai alasan dan tercatat di audit.</td></tr>
+              <tr><td>Laporan</td><td>Ringkasan bulanan: omzet, HPP, laba kotor, botol, dan sisa. Unduh CSV atau PDF investor.</td></tr>
+              <tr><td>Bahan &amp; HPP</td><td>Stok bahan, catat pembelian (harga per satuan dihitung otomatis), dan koreksi stok.</td></tr>
+              <tr><td>Pengumuman</td><td>Kabar ke semua pelanggan lewat kotak masuk dan notifikasi. Tidak membunyikan HP di jam tenang 21.30–05.00 dan tidak dikirim ke yang mematikan “Menu baru &amp; info”.</td></tr>
+              <tr><td>Notifikasi</td><td>Kabar untuk tim: pembayaran, stok sisa, batch hampir kedaluwarsa, shift belum ditutup. Atur jenis yang diterima lewat ikon pengaturan.</td></tr>
+              <tr><td>Tim &amp; audit</td><td>Tambah anggota (nama, email, nomor WhatsApp, peran), nonaktifkan akses, dan lihat jejak semua aksi penting.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="bab" id="pasang">
+      <div class="bab-h">
+        <span class="mono">09 · Pasang &amp; notifikasi</span>
+        <h2>Pasang Backoffice di HP kasir</h2>
+        <p>Backoffice bisa dipasang seperti aplikasi (ikon hitam “Copro BO”) supaya notifikasi tim masuk ke HP.</p>
+      </div>
+      <div class="grid2">
+        <div class="card">
+          <span class="mono">iPhone · Safari</span>
+          <ol>
+            <li>Buka copro-bo.baskom.fun di Safari, lalu masuk.</li>
+            <li><span class="ui">Bagikan</span> → <span class="ui">Tambah ke Layar Utama</span>.</li>
+            <li>Buka dari ikon, lalu <span class="ui">Notifikasi</span> → <span class="ui">Nyalakan notifikasi</span>.</li>
+          </ol>
+          <p class="note">Butuh iOS 16.4 atau lebih baru.</p>
+        </div>
+        <div class="card">
+          <span class="mono">Android · Chrome / desktop</span>
+          <ol>
+            <li>Buka copro-bo.baskom.fun, lalu masuk.</li>
+            <li>Menu <span class="ui">⋮</span> → <span class="ui">Instal aplikasi</span> (atau ikon pasang di bilah alamat desktop).</li>
+            <li><span class="ui">Notifikasi</span> → <span class="ui">Nyalakan notifikasi</span>.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Copro Backoffice · Baskom Labs. Video memakai data contoh, bukan data pelanggan asli.</span>
+    <a href="copro.html">← Panduan Pelanggan</a>
+  </div>
+</footer>
+<script>// Bab video: klik untuk lompat, sorot bab yang sedang diputar.
+document.querySelectorAll('figure.vid').forEach((fig) => {
+  const v = fig.querySelector('video');
+  const caps = JSON.parse(fig.dataset.caps || '[]');
+  const cap = fig.querySelector('figcaption');
+  const fmt = (t) => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+  const btns = caps.map((c) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chap';
+    b.innerHTML = `<time>${fmt(c.t)}</time><span></span>`;
+    b.lastChild.textContent = c.text;
+    b.addEventListener('click', () => { v.currentTime = c.t + 0.05; v.play().catch(() => {}); });
+    cap.appendChild(b);
+    return b;
+  });
+  v.addEventListener('timeupdate', () => {
+    let i = -1; caps.forEach((c, k) => { if (v.currentTime + 0.1 >= c.t) i = k; });
+    btns.forEach((b, k) => b.classList.toggle('on', k === i));
+  });
+});
+// Sorot daftar isi sesuai bab yang terlihat.
+const links = [...document.querySelectorAll('.toc a')];
+const io = new IntersectionObserver((es) => es.forEach((e) => {
+  if (e.isIntersecting) links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+}), { rootMargin: '-30% 0px -60% 0px' });
+document.querySelectorAll('section.bab').forEach((s) => io.observe(s));
+</script>
+</body>
+</html>
