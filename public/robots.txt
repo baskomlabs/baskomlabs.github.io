@@ -1,4 +1,5 @@
 User-agent: *
+Disallow: /jaganak/
 Allow: /
 
 Sitemap: https://baskomlabs.github.io/sitemap.xml
