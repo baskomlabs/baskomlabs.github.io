@@ -10,9 +10,9 @@ function PrivacyPolicy({ app }) {
             <Link to="/" className="close-btn btn-secondary">Back to Home</Link>
           </div>
           <div className="document-content">
-            <p className="meta">Effective Date: November 28, 2026 (version 2026-11) · App ID id.baskomlabs.jaganak · <a href="#id">Bahasa Indonesia ↓</a></p>
+            <p className="meta">Effective Date: December 7, 2026 (version 2026-12) · App ID id.baskomlabs.jaganak · <a href="#id">Bahasa Indonesia ↓</a></p>
             <p><strong>Jaganak</strong> ("the app", "we", "our") is a parental companion app operated by BaskomLabs. Parents install it on their own phone, and with the family's agreement on the child's phone, to set screen-time limits, block harmful sites and apps, and know that the child arrived safely. The app is used by parents; the child's phone runs a companion mode that parents set up.</p>
-            <p><strong>In short:</strong> we collect only what the features need, we never sell or share data with advertisers, there are no ads or analytics, and parents can download or delete all family data at any time.</p>
+            <p><strong>In short:</strong> we collect only what the features need, we never sell or share data with advertisers, there are no ads or advertising trackers, and parents can download or delete all family data at any time.</p>
 
             <h3>1. Data from parents</h3>
             <ul>
@@ -39,6 +39,8 @@ function PrivacyPolicy({ app }) {
               <li><strong>Cloudflare</strong> (Workers and D1) hosts the app's server and database.</li>
               <li><strong>Google Firebase Cloud Messaging</strong> and Apple Push Notification service deliver notifications.</li>
               <li><strong>Google</strong> and <strong>Apple</strong> handle sign-in; a WhatsApp message delivers sign-in codes for phone sign-in.</li>
+              <li><strong>Google Firebase Crashlytics</strong> (Android) receives a crash report when the app crashes: the error, device model, Android version, app state and a random installation ID. It contains no names, locations or app-usage data and is used only to fix bugs.</li>
+              <li><strong>OpenFreeMap</strong> (map tiles from OpenStreetMap data) draws the map in the parent's app. Your phone downloads the map area around the location being shown; coordinates and family data are not sent with that request.</li>
             </ul>
             <p>We do not sell personal data and do not share it for advertising. All connections use HTTPS.</p>
 
@@ -58,9 +60,9 @@ function PrivacyPolicy({ app }) {
             <hr id="id" style={{ margin: '3rem 0', opacity: 0.2 }} />
 
             <h3>Kebijakan Privasi Jaganak (Bahasa Indonesia)</h3>
-            <p className="meta">Berlaku sejak 28 November 2026 (versi 2026-11)</p>
+            <p className="meta">Berlaku sejak 7 Desember 2026 (versi 2026-12)</p>
             <p><strong>Jaganak</strong> adalah aplikasi pendamping orang tua yang dikelola BaskomLabs. Orang tua memasangnya di HP sendiri, dan dengan kesepakatan keluarga di HP anak, untuk mengatur batas waktu layar, menutup situs dan aplikasi berbahaya, dan tahu anak sudah sampai dengan selamat. Aplikasi dipakai oleh orang tua; HP anak menjalankan mode pendamping yang diatur orang tua.</p>
-            <p><strong>Singkatnya:</strong> kami hanya mengambil data yang dibutuhkan fitur, tidak pernah menjual atau membagikannya ke pengiklan, tanpa iklan dan analitik, dan orang tua bisa mengunduh atau menghapus semua data keluarga kapan saja.</p>
+            <p><strong>Singkatnya:</strong> kami hanya mengambil data yang dibutuhkan fitur, tidak pernah menjual atau membagikannya ke pengiklan, tanpa iklan atau pelacak iklan, dan orang tua bisa mengunduh atau menghapus semua data keluarga kapan saja.</p>
 
             <h3>1. Data dari orang tua</h3>
             <ul>
@@ -87,6 +89,8 @@ function PrivacyPolicy({ app }) {
               <li><strong>Cloudflare</strong> (Workers dan D1) menjadi tempat server dan basis data aplikasi.</li>
               <li><strong>Google Firebase Cloud Messaging</strong> dan Apple Push Notification service mengirim notifikasi.</li>
               <li><strong>Google</strong> dan <strong>Apple</strong> menangani proses masuk; pesan WhatsApp mengirim kode masuk untuk login dengan nomor HP.</li>
+              <li><strong>Google Firebase Crashlytics</strong> (Android) menerima laporan saat aplikasi crash: jenis galat, model perangkat, versi Android, status aplikasi, dan ID instalasi acak. Laporan ini tidak berisi nama, lokasi, atau data pemakaian aplikasi, dan hanya dipakai untuk memperbaiki galat.</li>
+              <li><strong>OpenFreeMap</strong> (peta dari data OpenStreetMap) menggambar peta di aplikasi orang tua. HP Anda mengunduh potongan peta di sekitar lokasi yang ditampilkan; koordinat dan data keluarga tidak ikut dikirim dalam permintaan itu.</li>
             </ul>
             <p>Kami tidak menjual data pribadi dan tidak membagikannya untuk iklan. Semua koneksi memakai HTTPS.</p>
 
