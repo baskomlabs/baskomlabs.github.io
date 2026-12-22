@@ -95,7 +95,7 @@ function PrivacyPolicy({ app }) {
             <Link to="/" className="close-btn btn-secondary">Back to Home</Link>
           </div>
           <div className="document-content">
-            <p className="meta">Effective Date: December 7, 2026 (version 2026-12) · App ID id.baskomlabs.jaganak · <a href="#id">Bahasa Indonesia ↓</a></p>
+            <p className="meta">Effective Date: December 22, 2026 (version 2026-12-22) · App ID id.baskomlabs.jaganak · <a href="#id">Bahasa Indonesia ↓</a></p>
             <p><strong>Jaganak</strong> ("the app", "we", "our") is a parental companion app operated by BaskomLabs. Parents install it on their own phone, and with the family's agreement on the child's phone, to set screen-time limits, block harmful sites and apps, and know that the child arrived safely. The app is used by parents; the child's phone runs a companion mode that parents set up.</p>
             <p><strong>In short:</strong> we collect only what the features need, we never sell or share data with advertisers, there are no ads or advertising trackers, and parents can download or delete all family data at any time.</p>
 
@@ -108,13 +108,15 @@ function PrivacyPolicy({ app }) {
             <h3>2. Data from the child's phone</h3>
             <ul>
               <li><strong>Profile</strong>: the child's nickname and age, entered by a parent. No account is created for the child.</li>
-              <li><strong>App usage</strong> (Android): the names of apps used today and for how long, used to enforce limits and show a daily summary. The list of installed apps is sent to parents so they can choose apps to block. Kept for 90 days.</li>
-              <li><strong>Location</strong>: collected only in the mode chosen in the Family Agreement (only during "Pamit" trips, during scheduled hours, or always), when the child presses Emergency, or when a parent asks. Location may be collected in the background in those modes. It is shown only to parents in the same family and is deleted automatically after 1, 3 or 7 days, as chosen by the parent.</li>
-              <li><strong>Battery level</strong> sent with a location, and a <strong>notification token</strong> (Firebase Cloud Messaging) so the app can deliver alerts.</li>
+              <li><strong>App usage</strong> (Android): the names of apps used today and for how long, used to enforce limits and show a daily summary. Kept for 90 days.</li>
+              <li><strong>Installed apps</strong> (Android): the list of apps on the child's phone is sent to parents so they can choose apps to block, and parents are told when a new app is installed. The list is kept while the child's profile exists; new-app alerts are kept for 90 days.</li>
+              <li><strong>Site names</strong> (Android): the name of a site closed by the filter and the name of a game top-up site that is opened are sent to parents. Kept for 90 days. Names of other sites are not stored or uploaded.</li>
+              <li><strong>Location</strong>: collected only in the mode the parent chooses (only during "Pamit" trips, during Pamit and school hours, or always; the child is told whenever this changes), when the child presses Emergency, or when a parent asks. Jaganak collects location <strong>in the background, even when the app is closed or not in use</strong>, to tell parents about a Pamit trip and about arriving at or leaving a safe spot. Location points are shown only to parents in the same family. Caregivers invited by a parent receive Pamit and safe-spot alerts, but not location points. Location points and safe-spot alerts are deleted automatically after 1, 3 or 7 days, as chosen by the parent.</li>
+              <li><strong>Battery level and protection status</strong> (which Jaganak permissions are on), what the child writes in the app (such as a Pamit destination or a reason for asking more time), and a <strong>notification token</strong> (Firebase Cloud Messaging) so the app can deliver alerts.</li>
             </ul>
 
             <h3>3. Site filter</h3>
-            <p>On Android the app uses a local VPN on the device as a DNS filter that blocks gambling, illegal lending, adult and family-blocked sites. Traffic is not routed to our servers or to third parties. Only domain names are checked against a list stored on the device; page contents and browsing history are not read, stored or uploaded.</p>
+            <p>On Android the app uses a local VPN on the device as a DNS filter that blocks gambling, illegal lending, adult and family-blocked sites. Site names are checked against a list stored on the device. Names that are not blocked are passed to the DNS server of the network the phone is using, as they would be without the filter; Jaganak does not add a DNS server of its own or of a third party. Other traffic does not go through this VPN. Page contents are not read. The only site names sent to parents are blocked sites and game top-up sites, as described in section 2.</p>
 
             <h3>4. What we never collect</h3>
             <p>Message contents, photos, contacts, call logs, voice recordings and full browsing history.</p>
@@ -130,14 +132,14 @@ function PrivacyPolicy({ app }) {
             <p>We do not sell personal data and do not share it for advertising. All connections use HTTPS.</p>
 
             <h3>6. Children and consent</h3>
-            <p>Child data is processed with the consent of the parent who creates the child's profile, in line with Indonesia's Personal Data Protection Law (UU PDP). The child's phone always shows a "Jaganak aktif" notification while protection is on, and the app icon is never hidden.</p>
+            <p>Child data is processed with the consent of the parent who creates the child's profile, in line with Indonesia's Personal Data Protection Law (UU PDP). The child's phone then shows what is collected and asks for agreement; nothing on that phone is monitored or uploaded before "Setuju dan lanjut" (Agree and continue) is pressed. Location, site filter (VPN) and app-usage access are each explained again before Android asks for the permission. The child's phone shows a "Jaganak aktif" notification while protection is on. If that notification is turned off, app usage, installed apps, site names and background location stop being sent and parents are told; the app icon is never hidden.</p>
 
             <h3>7. Retention, download and deletion</h3>
             <div className="alert-box">
               <strong>How to download or delete your data:</strong><br/>
               Open the app &gt; <strong>Akun</strong> &gt; <strong>Data keluarga</strong>. Choose <strong>Unduh semua data</strong> to get a copy, or <strong>Hapus akun dan semua data</strong> to permanently delete the child profiles, rules, agreement, location history and usage. If a second parent remains, the family data stays available to them. You can also email us to request deletion.
             </div>
-            <p>Location: 1, 3 or 7 days. App usage: 90 days. Profile and settings: until the account is deleted.</p>
+            <p>Location: 1, 3 or 7 days. App usage, site names, new-app alerts, Pamit trips, time requests and other activity: 90 days. Installed-app list, latest battery and protection status, safe spots, Family Agreements, the record of consent, profile and settings: until the account is deleted.</p>
 
             <h3>8. Changes and contact</h3>
             <p>If this policy changes, we update this page and its effective date before the change takes effect. Email: <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a></p>
@@ -145,7 +147,7 @@ function PrivacyPolicy({ app }) {
             <hr id="id" style={{ margin: '3rem 0', opacity: 0.2 }} />
 
             <h3>Kebijakan Privasi Jaganak (Bahasa Indonesia)</h3>
-            <p className="meta">Berlaku sejak 7 Desember 2026 (versi 2026-12)</p>
+            <p className="meta">Berlaku sejak 22 Desember 2026 (versi 2026-12-22)</p>
             <p><strong>Jaganak</strong> adalah aplikasi pendamping orang tua yang dikelola BaskomLabs. Orang tua memasangnya di HP sendiri, dan dengan kesepakatan keluarga di HP anak, untuk mengatur batas waktu layar, menutup situs dan aplikasi berbahaya, dan tahu anak sudah sampai dengan selamat. Aplikasi dipakai oleh orang tua; HP anak menjalankan mode pendamping yang diatur orang tua.</p>
             <p><strong>Singkatnya:</strong> kami hanya mengambil data yang dibutuhkan fitur, tidak pernah menjual atau membagikannya ke pengiklan, tanpa iklan atau pelacak iklan, dan orang tua bisa mengunduh atau menghapus semua data keluarga kapan saja.</p>
 
@@ -158,13 +160,15 @@ function PrivacyPolicy({ app }) {
             <h3>2. Data dari HP anak</h3>
             <ul>
               <li><strong>Profil</strong>: nama panggilan dan usia anak, diisi orang tua. Anak tidak dibuatkan akun.</li>
-              <li><strong>Pemakaian aplikasi</strong> (Android): nama aplikasi yang dipakai hari ini dan lamanya, untuk menegakkan batas waktu dan rekap harian. Daftar aplikasi terpasang dikirim ke orang tua agar bisa memilih aplikasi yang diblokir. Disimpan 90 hari.</li>
-              <li><strong>Lokasi</strong>: hanya diambil sesuai mode di Kesepakatan Keluarga (hanya saat Pamit, pada jam yang disepakati, atau selalu), saat anak menekan Darurat, atau saat orang tua meminta. Pada mode tersebut lokasi bisa diambil di latar belakang. Lokasi hanya terlihat oleh orang tua di keluarga yang sama dan terhapus otomatis setelah 1, 3, atau 7 hari sesuai pilihan orang tua.</li>
-              <li><strong>Level baterai</strong> yang dikirim bersama lokasi, dan <strong>token notifikasi</strong> (Firebase Cloud Messaging) agar kabar bisa terkirim.</li>
+              <li><strong>Pemakaian aplikasi</strong> (Android): nama aplikasi yang dipakai hari ini dan lamanya, untuk menegakkan batas waktu dan rekap harian. Disimpan 90 hari.</li>
+              <li><strong>Aplikasi terpasang</strong> (Android): daftar aplikasi di HP anak dikirim ke orang tua agar bisa memilih aplikasi yang diblokir, dan orang tua dikabari saat ada aplikasi baru dipasang. Daftar disimpan selama profil anak ada; kabar aplikasi baru disimpan 90 hari.</li>
+              <li><strong>Nama situs</strong> (Android): nama situs yang ditutup filter dan nama situs top-up game yang dibuka dikirim ke orang tua. Disimpan 90 hari. Nama situs lain tidak disimpan atau diunggah.</li>
+              <li><strong>Lokasi</strong>: hanya diambil sesuai mode yang dipilih orang tua (hanya saat Pamit, saat Pamit dan jam sekolah, atau selalu; anak diberi tahu setiap kali pilihan ini berubah), saat anak menekan Darurat, atau saat orang tua meminta. Jaganak mengumpulkan lokasi <strong>di latar belakang, bahkan saat aplikasi ditutup atau tidak digunakan</strong>, untuk mengabari orang tua soal Pamit dan saat anak tiba di atau meninggalkan titik aman. Titik lokasi hanya terlihat oleh orang tua di keluarga yang sama. Pengasuh yang diundang orang tua menerima kabar Pamit dan titik aman, tapi tidak melihat titik lokasi. Titik lokasi dan kabar titik aman terhapus otomatis setelah 1, 3, atau 7 hari sesuai pilihan orang tua.</li>
+              <li><strong>Level baterai dan status perlindungan</strong> (izin Jaganak yang menyala), tulisan anak di aplikasi (misalnya tujuan Pamit atau alasan minta tambah waktu), dan <strong>token notifikasi</strong> (Firebase Cloud Messaging) agar kabar bisa terkirim.</li>
             </ul>
 
             <h3>3. Filter situs</h3>
-            <p>Di Android aplikasi memakai VPN lokal di perangkat sebagai filter DNS untuk menutup situs judi, pinjaman ilegal, dewasa, dan daftar blokir keluarga. Lalu lintas tidak dialihkan ke server kami atau pihak ketiga. Hanya nama domain yang dicocokkan dengan daftar di perangkat; isi halaman dan riwayat penelusuran tidak dibaca, disimpan, atau diunggah.</p>
+            <p>Di Android aplikasi memakai VPN lokal di perangkat sebagai filter DNS untuk menutup situs judi, pinjaman ilegal, dewasa, dan daftar blokir keluarga. Nama situs dicocokkan dengan daftar di perangkat. Yang tidak diblokir diteruskan ke server DNS jaringan yang sedang dipakai HP, sama seperti tanpa filter; Jaganak tidak menambahkan server DNS sendiri atau milik pihak ketiga. Lalu lintas lain tidak melewati VPN ini, dan isi halaman tidak dibaca. Nama situs yang dikirim ke orang tua hanya situs yang ditutup dan situs top-up game, seperti di bagian 2.</p>
 
             <h3>4. Yang tidak pernah kami ambil</h3>
             <p>Isi pesan, foto, kontak, riwayat panggilan, rekaman suara, dan riwayat penelusuran lengkap.</p>
@@ -180,14 +184,14 @@ function PrivacyPolicy({ app }) {
             <p>Kami tidak menjual data pribadi dan tidak membagikannya untuk iklan. Semua koneksi memakai HTTPS.</p>
 
             <h3>6. Anak dan persetujuan</h3>
-            <p>Data anak diproses atas persetujuan orang tua yang membuat profil anak, sesuai UU Pelindungan Data Pribadi. HP anak selalu menampilkan notifikasi "Jaganak aktif" selama perlindungan menyala, dan ikon aplikasi tidak pernah disembunyikan.</p>
+            <p>Data anak diproses atas persetujuan orang tua yang membuat profil anak, sesuai UU Pelindungan Data Pribadi. Setelah itu HP anak menampilkan data apa saja yang diambil dan meminta persetujuan; tidak ada yang dipantau atau dikirim dari HP itu sebelum tombol "Setuju dan lanjut" ditekan. Lokasi, filter situs (VPN), dan akses pemakaian dijelaskan lagi sebelum Android meminta izinnya. HP anak menampilkan notifikasi "Jaganak aktif" selama perlindungan menyala. Kalau notifikasi itu dimatikan, pemakaian, daftar aplikasi, nama situs, dan lokasi latar belakang berhenti dikirim dan orang tua diberi tahu; ikon aplikasi tidak pernah disembunyikan.</p>
 
             <h3>7. Masa simpan, unduh, dan hapus</h3>
             <div className="alert-box">
               <strong>Cara mengunduh atau menghapus data:</strong><br/>
               Buka aplikasi &gt; <strong>Akun</strong> &gt; <strong>Data keluarga</strong>. Pilih <strong>Unduh semua data</strong> untuk mendapat salinan, atau <strong>Hapus akun dan semua data</strong> untuk menghapus permanen profil anak, aturan, Kesepakatan, riwayat lokasi, dan pemakaian. Bila ada orang tua kedua, data keluarga tetap ada untuknya. Anda juga bisa meminta penghapusan lewat email.
             </div>
-            <p>Lokasi: 1, 3, atau 7 hari. Pemakaian aplikasi: 90 hari. Profil dan pengaturan: selama akun ada.</p>
+            <p>Lokasi: 1, 3, atau 7 hari. Pemakaian aplikasi, nama situs, kabar aplikasi baru, Pamit, permintaan waktu, dan riwayat lainnya: 90 hari. Daftar aplikasi terpasang, status baterai dan perlindungan terakhir, titik aman, Kesepakatan Keluarga, catatan persetujuan, profil, dan pengaturan: selama akun ada.</p>
 
             <h3>8. Perubahan dan kontak</h3>
             <p>Jika kebijakan ini berubah, kami memperbarui halaman ini beserta tanggal berlakunya sebelum perubahan diterapkan. Email: <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a></p>
