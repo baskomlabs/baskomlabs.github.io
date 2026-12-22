@@ -210,7 +210,7 @@ function PrivacyPolicy({ app }) {
             <Link to="/" className="close-btn btn-secondary">Back to Home</Link>
           </div>
           <div className="document-content">
-            <p className="meta">Effective Date: October 21, 2026 · App ID com.baskom.qrisparser · <a href="#id">Bahasa Indonesia ↓</a></p>
+            <p className="meta">Effective Date: December 23, 2026 · App ID com.baskom.qrisparser · <a href="#id">Bahasa Indonesia ↓</a></p>
             <p><strong>QRSTU</strong> ("the app", "we", "our") is a QRIS reader, scanner and tracker for Android, operated by BaskomLabs. It only reads and explains QRIS codes. It does not make payments or move money.</p>
 
             <h3>1. Camera, images and NFC</h3>
@@ -233,7 +233,7 @@ function PrivacyPolicy({ app }) {
 
             <h3>4. Advertising</h3>
             <p>The free version shows ads served through <strong>Unity LevelPlay (ironSource)</strong> mediation, with partner networks including Unity Ads, AppLovin, Pangle, Mintegral and Meta Audience Network. These services may use your device's <strong>Advertising ID</strong> and technical information to show and measure ads, under their own privacy policies. Where required, the app shows Google's consent form (User Messaging Platform) before ads load. You can change your choice at any time in <strong>About → Ad Privacy Settings</strong>, and you can reset or delete your Advertising ID in Android settings.</p>
-            <p><strong>Premium</strong> removes all ads. Payment is handled by Google Play Billing; we never receive your card details.</p>
+            <p><strong>Premium</strong> removes all ads. Payment is handled by Google Play Billing; we never receive your card details. If you are signed in, we store your Google Play purchase token and the plan you bought in Firebase Cloud Firestore. We use them to check the purchase with Google Play and turn on your Premium badge. After you delete your account, this data is deleted within a few days.</p>
 
             <h3>5. Children</h3>
             <p>The app is not directed at children under 13, and we do not knowingly collect data from them.</p>
@@ -250,7 +250,7 @@ function PrivacyPolicy({ app }) {
             <hr id="id" style={{ margin: '3rem 0', opacity: 0.2 }} />
 
             <h3>Kebijakan Privasi QRSTU (Bahasa Indonesia)</h3>
-            <p className="meta">Berlaku sejak 21 Oktober 2026</p>
+            <p className="meta">Berlaku sejak 23 Desember 2026</p>
             <p><strong>QRSTU</strong> adalah aplikasi Android untuk membaca, memindai dan mencatat QRIS, dikelola oleh BaskomLabs. Aplikasi ini hanya membaca dan menjelaskan kode QRIS, tidak melakukan pembayaran atau memindahkan dana.</p>
 
             <h3>1. Kamera, gambar dan NFC</h3>
@@ -273,7 +273,7 @@ function PrivacyPolicy({ app }) {
 
             <h3>4. Iklan</h3>
             <p>Versi gratis menampilkan iklan melalui mediasi <strong>Unity LevelPlay (ironSource)</strong>, dengan jaringan mitra antara lain Unity Ads, AppLovin, Pangle, Mintegral dan Meta Audience Network. Layanan ini dapat memakai <strong>Advertising ID</strong> dan informasi teknis perangkat untuk menampilkan dan mengukur iklan, sesuai kebijakan privasi masing-masing. Bila diwajibkan, aplikasi menampilkan formulir persetujuan Google (User Messaging Platform) sebelum iklan dimuat. Pilihan itu bisa diubah kapan saja lewat <strong>Tentang → Pengaturan Privasi Iklan</strong>, dan Advertising ID bisa direset atau dihapus di pengaturan Android.</p>
-            <p><strong>Premium</strong> menghapus semua iklan. Pembayaran ditangani Google Play Billing; kami tidak pernah menerima data kartu Anda.</p>
+            <p><strong>Premium</strong> menghapus semua iklan. Pembayaran ditangani Google Play Billing; kami tidak pernah menerima data kartu Anda. Jika Anda login, kami menyimpan token pembelian Google Play dan paket yang Anda beli di Firebase Cloud Firestore. Data ini dipakai untuk memeriksa pembelian ke Google Play dan menyalakan badge Premium. Setelah Anda menghapus akun, data ini dihapus dalam beberapa hari.</p>
 
             <h3>5. Anak-anak</h3>
             <p>Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun dan kami tidak dengan sengaja mengumpulkan data dari mereka.</p>
