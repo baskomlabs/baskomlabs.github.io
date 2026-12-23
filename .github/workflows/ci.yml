@@ -29,5 +29,8 @@ jobs:
       - name: Lint (oxlint)
         run: npm run lint
 
+      - name: Test old hash links
+        run: node --test scripts/hash-redirect.test.mjs
+
       - name: Build & Prerender
         run: npm run build

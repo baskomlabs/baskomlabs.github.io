@@ -335,7 +335,7 @@ function PrivacyPolicy({ app }) {
             <Link to="/" className="close-btn btn-secondary">Back to Home</Link>
           </div>
           <div className="document-content">
-            <p className="meta">Effective Date: October 21, 2026 · App ID com.baskom.pembacakue · <a href="#id">Bahasa Indonesia ↓</a></p>
+            <p className="meta">Effective Date: December 23, 2026 · App ID com.baskom.pembacakue · <a href="#id">Bahasa Indonesia ↓</a></p>
             <p><strong>PembacaKUE</strong> ("the app", "we", "our") reads the balance and transaction history of Indonesian electronic money cards (e-Money/e-Toll, Flazz, TapCash, Brizzi, JakCard) over NFC. It is operated by BaskomLabs.</p>
             <p><strong>In short:</strong> your card balance, serial number and transaction history are read and stored on your own device. Card contents are never sent to any server, and the app cannot change your balance: it only reads, it never writes.</p>
 
@@ -349,17 +349,20 @@ function PrivacyPolicy({ app }) {
 
             <h3>2. Data sent to our servers</h3>
             <ul>
-              <li><strong>A SHA-256 hash of the card serial number</strong> (not the number itself), the <strong>card type</strong> and the <strong>read time</strong>: used to count how many different cards are read so we know which card types need better support. The real serial number is never sent and cannot be recovered from the hash.</li>
-              <li><strong>Terminal/gate names you correct yourself</strong>: crowdsourced so other users see a readable place name instead of a raw terminal code. Place names only, not linked to your identity.</li>
+              <li><strong>A random code per card</strong>, the <strong>card type</strong> and the <strong>read date</strong>: used to count how many different cards are read so we know which card types need better support. The code is made with a key that exists only on your phone, so we cannot turn it back into the serial number. Turn this off in <strong>Settings → Share Anonymous Statistics</strong>.</li>
+              <li><strong>A technical log of cards that could not be read</strong>, only if you turn on <strong>Settings → Help Support New Cards</strong>: chip type, the commands the app sent, and the length and status of the card's replies. The card number and contents are removed before sending.</li>
+              <li><strong>Terminal/gate names you enter yourself</strong>: a suggestion for other users, stored with your anonymous ID and readable only by us. If we approve it, other users see only the place name.</li>
+              <li><strong>Error reports</strong> through Firebase Crashlytics: the type of error, phone model and Android version.</li>
               <li><strong>An anonymous Firebase Authentication ID</strong>, created automatically without email, phone number or any account, used only to prevent abuse of data writes.</li>
             </ul>
+            <p><strong>Version 0.78 and older</strong> send a SHA-256 hash of the card serial number with the time of reading. Such a hash can technically be matched back to the serial number. The log of unreadable cards, if turned on, can also contain a JakCard card number. Update to version 0.79 or newer to stop this.</p>
             <p>Your balance and transaction list are <strong>never</strong> sent to our servers.</p>
 
             <h3>3. Location</h3>
             <p>Location permission is requested only when you open the <strong>Toll Rate Calculator</strong>, and used only while that screen is open. Coordinates are sent to third-party map services to turn them into place names and routes: OpenStreetMap Nominatim, Photon (Komoot) and OSRM. We do not store your location history, on the device or on our servers. Declining location does not affect card reading.</p>
 
             <h3>4. Advertising</h3>
-            <p>The free version shows ads through <strong>ironSource / Unity LevelPlay</strong>, which may use your device's <strong>Advertising ID</strong>. Before ads load, the app shows Google's official consent form (User Messaging Platform). You can change that choice at any time in <strong>Settings → Ad Privacy Settings</strong>.</p>
+            <p>The free version shows ads through <strong>ironSource / Unity LevelPlay</strong>, which may use your device's <strong>Advertising ID</strong>. Before ads load, the app checks your consent status through Google's User Messaging Platform. The form appears if it is available for your region, and you can change your choice in <strong>Settings → Ad Privacy Settings</strong>. Without consent, ads still appear and the ad networks are told you did not agree to personalisation.</p>
             <p>The ad-free subscription stops ads from loading entirely. Payment is handled by Google Play Billing; we never receive or store your card details.</p>
 
             <h3>5. Data export</h3>
@@ -374,7 +377,7 @@ function PrivacyPolicy({ app }) {
             <hr id="id" style={{ margin: '3rem 0', opacity: 0.2 }} />
 
             <h3>Kebijakan Privasi PembacaKUE (Bahasa Indonesia)</h3>
-            <p className="meta">Berlaku sejak 21 Oktober 2026</p>
+            <p className="meta">Berlaku sejak 23 Desember 2026</p>
             <p><strong>Ringkasnya:</strong> saldo, nomor seri, dan riwayat transaksi kartu uang elektronik Anda dibaca dan disimpan di perangkat Anda sendiri. Isi kartu tidak pernah kami kirim ke server mana pun, dan kami tidak pernah bisa mengubah saldo kartu Anda. Aplikasi ini hanya membaca, tidak menulis.</p>
 
             <h3>1. Data yang tetap di perangkat Anda</h3>
@@ -387,17 +390,20 @@ function PrivacyPolicy({ app }) {
 
             <h3>2. Data yang dikirim ke server kami</h3>
             <ul>
-              <li><strong>Sidik (hash) SHA-256 nomor seri kartu</strong> (bukan nomor aslinya), <strong>jenis kartu</strong> dan <strong>waktu pembacaan</strong>: untuk menghitung berapa banyak kartu berbeda yang terbaca, supaya kami tahu jenis kartu mana yang perlu didukung lebih baik. Nomor seri asli tidak pernah dikirim dan tidak bisa dipulihkan dari hash-nya.</li>
-              <li><strong>Nama terminal/gerbang yang Anda perbaiki sendiri</strong>: urun daya agar pengguna lain melihat nama tempat yang mudah dibaca. Hanya nama tempat, tanpa kaitan ke identitas Anda.</li>
+              <li><strong>Kode acak per kartu</strong>, <strong>jenis kartu</strong> dan <strong>tanggal pembacaan</strong>: untuk menghitung berapa banyak kartu berbeda yang terbaca, supaya kami tahu jenis kartu mana yang perlu didukung lebih baik. Kodenya dibuat dengan kunci yang hanya ada di HP Anda, jadi kami tidak bisa mengembalikannya ke nomor seri kartu. Bisa dimatikan lewat <strong>Pengaturan → Kirim Statistik Anonim</strong>.</li>
+              <li><strong>Log teknis kartu yang gagal dibaca</strong>, hanya kalau Anda menyalakan <strong>Pengaturan → Bantu Dukung Kartu Baru</strong>: jenis chip, perintah yang dikirim aplikasi, serta panjang dan status jawaban kartu. Nomor dan isi kartu dibuang sebelum dikirim.</li>
+              <li><strong>Nama terminal/gerbang yang Anda beri sendiri</strong>: usulan untuk pengguna lain, disimpan bersama ID anonim Anda dan hanya bisa dibaca oleh kami. Kalau disetujui, yang tampil ke pengguna lain hanya nama tempatnya.</li>
+              <li><strong>Laporan error</strong> lewat Firebase Crashlytics: jenis error, model HP dan versi Android.</li>
               <li><strong>ID anonim Firebase Authentication</strong>, dibuat otomatis tanpa email, nomor telepon atau akun apa pun, semata-mata untuk mencegah penyalahgunaan penulisan data.</li>
             </ul>
+            <p><strong>Versi 0.78 ke bawah</strong> mengirim hash SHA-256 dari nomor seri kartu beserta jam pembacaannya. Hash seperti itu secara teknis bisa dicocokkan kembali ke nomor serinya. Log kartu yang gagal dibaca, kalau dinyalakan, juga bisa memuat nomor kartu JakCard. Perbarui aplikasi ke versi 0.79 atau lebih baru untuk menghentikannya.</p>
             <p>Nominal saldo dan daftar transaksi <strong>tidak pernah</strong> dikirim ke server kami.</p>
 
             <h3>3. Lokasi</h3>
             <p>Izin lokasi hanya diminta saat Anda membuka <strong>Kalkulator Tarif Tol</strong>, dan hanya dipakai selama layar itu terbuka. Koordinat dikirim ke layanan peta pihak ketiga untuk diubah menjadi nama tempat dan rute: OpenStreetMap Nominatim, Photon (Komoot) dan OSRM. Kami tidak menyimpan riwayat lokasi Anda. Menolak izin lokasi tidak memengaruhi pembacaan kartu.</p>
 
             <h3>4. Iklan</h3>
-            <p>Versi gratis menampilkan iklan melalui <strong>ironSource / Unity LevelPlay</strong>, yang dapat menggunakan <strong>Advertising ID</strong> perangkat Anda. Sebelum iklan dimuat, aplikasi menampilkan formulir persetujuan resmi Google (User Messaging Platform). Pilihan itu bisa diubah kapan saja lewat <strong>Pengaturan → Pengaturan Privasi Iklan</strong>.</p>
+            <p>Versi gratis menampilkan iklan melalui <strong>ironSource / Unity LevelPlay</strong>, yang dapat menggunakan <strong>Advertising ID</strong> perangkat Anda. Sebelum iklan dimuat, aplikasi memeriksa status persetujuan lewat Google User Messaging Platform. Formulirnya tampil kalau tersedia untuk wilayah Anda, dan pilihannya bisa diubah lewat <strong>Pengaturan → Pengaturan Privasi Iklan</strong>. Tanpa persetujuan, iklan tetap tampil dan jaringan iklan diberi tahu bahwa Anda tidak menyetujui personalisasi.</p>
             <p>Berlangganan bebas iklan menghentikan pemuatan iklan sepenuhnya. Pembayaran ditangani Google Play Billing; kami tidak pernah menerima atau menyimpan data kartu kredit Anda.</p>
 
             <h3>5. Ekspor data</h3>

@@ -18,7 +18,9 @@
         if (h.indexOf('#/') === 0) {
           var path = h.slice(1);
           if (path === '/home') path = '/';
-          window.location.replace(path + window.location.search);
+          // "#//other.site" would leave this site, so only follow paths that stay on it.
+          var to = new URL(path + window.location.search, window.location.origin);
+          if (to.origin === window.location.origin) window.location.replace(to.href);
         } else if (/^#(privacy-policy|tos-)[a-z-]*$/.test(h)) {
           // Older Play listings use /#privacy-policy-<app> (no slash).
           window.location.replace('/' + h.slice(1) + '/' + window.location.search);
