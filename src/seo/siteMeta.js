@@ -536,6 +536,22 @@ export const ROUTES = [
     desc_en: 'Privacy policy for Rak Rame, a goods sorting puzzle set in a warung: what data it uses, ads, purchases, and how to delete it.',
   },
   {
+    path: '/privacy-policy-padifall',
+    priority: 0.4,
+    title_id: `Kebijakan Privasi Padifall${L}`,
+    title_en: `Padifall Privacy Policy${L}`,
+    desc_id: 'Kebijakan privasi Padifall, game puzzle balok sawah terasering: data yang dipakai, iklan, pembelian, dan cara menghapusnya.',
+    desc_en: 'Privacy policy for Padifall, a rice terrace block puzzle: what data it uses, ads, purchases, and how to delete it.',
+  },
+  {
+    path: '/tos-padifall',
+    priority: 0.3,
+    title_id: `Ketentuan Layanan Padifall${L}`,
+    title_en: `Padifall Terms of Service${L}`,
+    desc_id: 'Ketentuan layanan game Padifall: progres, video hadiah, Kartu Petani, dan pengembalian dana.',
+    desc_en: 'Terms of service for the Padifall game: progress, reward videos, the Farmer Card, and refunds.',
+  },
+  {
     path: '/help-copro',
     priority: 0.3,
     title_id: `Bantuan Copro${L}`,

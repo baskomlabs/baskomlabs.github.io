@@ -86,6 +86,73 @@ function PrivacyPolicy({ app }) {
     );
   }
 
+  if (app === 'Padifall') {
+    return (
+      <section className="active-view">
+        <div className="glass-card document-card">
+          <div className="card-header">
+            <h2>Privacy Policy - Padifall</h2>
+            <Link to="/" className="close-btn btn-secondary">Back to Home</Link>
+          </div>
+          <div className="document-content">
+            <p className="meta">Effective Date: December 25, 2026 · App ID id.baskom.padifall · <a href="#id">Bahasa Indonesia ↓</a></p>
+            <p>Padifall is a rice terrace block puzzle game for Android, made by Baskom. This page explains what data the game uses, why, and how to delete it.</p>
+            <h3>Stored on your phone</h3>
+            <p>Your board, scores, landscapes, and settings are stored on your phone. The game has no accounts of its own and does not ask for your name, phone number, contacts, photos, or GPS location. If Android backup is on, Google may keep a copy of this data in your Google account.</p>
+            <h3>Google Play Games</h3>
+            <p>If your phone is signed in to Google Play Games, the game saves your progress to your own Google Play Games account and unlocks achievements. The saved progress is your best score, number of harvested terraces, days played, rounds played, and longest flow. This keeps your progress when you change phones. We do not receive your name, email, or friends list, and your settings and consent choices are not saved there. The game is fully playable without Google Play Games. Google explains how it handles data in its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>.</p>
+            <h3>Gameplay data, only if you allow it</h3>
+            <p>After the third finished round, the game asks whether it may send gameplay data. If you allow it, we receive events such as round started, round finished, score, number of moves, help used, and settings chosen. Events from before your answer are kept on the phone and are only sent if you allow it. They come with a random number created by the game, the game version, Android version, memory size, and phone language. We use them to fix parts of the game that are too hard or unclear. Google Analytics for Firebase processes this data.</p>
+            <p>If you say no, this data is not sent and the full game still works. You can change this in Settings at any time.</p>
+            <h3>Crash reports and remote settings</h3>
+            <p>Crash reports follow the same choice. If you allow gameplay data and the game crashes, Firebase Crashlytics sends a report with the phone model, Android version, and the part of the code that failed. Firebase Remote Config adjusts game values such as the daily number of videos and needs an installation number from Firebase. It works even if gameplay data is not allowed.</p>
+            <h3>Ads</h3>
+            <p>Padifall only shows reward videos that you choose to watch. They are served through Unity LevelPlay, with the ironSource and Unity Ads networks. They and their partners may use your advertising ID, IP address, approximate location from the IP address, device data, and interactions with ads to show and measure ads and to prevent ad fraud. Before the first video loads, the game asks whether ads may match your interests. You can change the answer in Settings. Unity explains how it handles data in its <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">privacy policy</a>. You can delete the advertising ID in Android settings.</p>
+            <p>The game does not show ads in the European Economic Area, the United Kingdom, or Switzerland. To know this, it checks the country code of the network, SIM, and phone settings, and the time zone. This check happens on your phone and the result is not sent.</p>
+            <h3>Purchases</h3>
+            <p>Google Play processes payments. We do not receive card numbers or bank details. The game only checks whether the Farmer Card has been bought.</p>
+            <h3>Reminders</h3>
+            <p>Daily reminders are created on your phone and are only on if you pick a time.</p>
+            <h3>Player age</h3>
+            <p>Padifall is meant for players aged 13 and over.</p>
+            <h3>Deleting data</h3>
+            <p>Open Settings in the game and tap the option to delete all data. Your progress on the phone and in Google Play Games is erased, and gameplay data stops being sent. If the phone is offline, the Google Play Games save is erased the next time the game opens with internet. Achievements stay in your Google Play Games account and can be deleted in the Google Play Games app. Uninstalling the app only removes the data on the phone. To ask us to delete gameplay data that was already sent, email <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a>.</p>
+            <h3>Changes</h3>
+            <p>If this policy changes, we update the text and date on this page.</p>
+
+            <hr id="id" style={{ margin: '3rem 0', opacity: 0.2 }} />
+
+            <h3>Kebijakan Privasi Padifall (Bahasa Indonesia)</h3>
+            <p className="meta">Berlaku mulai 25 Desember 2026</p>
+            <p>Padifall adalah game puzzle balok sawah terasering untuk Android, dibuat oleh Baskom. Halaman ini menjelaskan data apa yang dipakai game, untuk apa, dan cara menghapusnya.</p>
+            <h3>Yang tersimpan di HP kamu</h3>
+            <p>Papan, skor, pemandangan, dan setelan disimpan di HP. Game ini tidak punya akun sendiri dan tidak meminta nama, nomor telepon, kontak, foto, atau lokasi GPS. Kalau cadangan Android aktif, Google bisa menyimpan salinan data ini di akun Google kamu.</p>
+            <h3>Google Play Games</h3>
+            <p>Kalau HP kamu masuk ke Google Play Games, game menyimpan progres ke akun Google Play Games milikmu dan membuka achievement. Progres yang disimpan adalah skor terbaik, jumlah teras yang dipanen, jumlah hari bermain, jumlah ronde, dan aliran terpanjang. Gunanya supaya progresmu tetap ada saat ganti HP. Kami tidak menerima nama, email, atau daftar temanmu, dan setelan serta pilihan izinmu tidak ikut disimpan di sana. Tanpa Google Play Games, game tetap bisa dimainkan penuh. Cara Google mengolah data dijelaskan di <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">kebijakan privasi Google</a>.</p>
+            <h3>Data permainan, hanya kalau kamu mengizinkan</h3>
+            <p>Setelah ronde ketiga selesai, game bertanya apakah boleh mengirim data permainan. Kalau kamu mengizinkan, kami menerima kejadian seperti ronde mulai, ronde selesai, skor, jumlah langkah, bantuan yang dipakai, dan pilihan setelan. Kejadian sebelum kamu menjawab disimpan di HP dan hanya dikirim kalau kamu mengizinkan. Data ini disertai nomor acak yang dibuat game, versi game, versi Android, kapasitas memori, dan bahasa HP. Kami memakainya untuk memperbaiki bagian yang terlalu sulit atau membingungkan. Pengolahnya Google Analytics for Firebase.</p>
+            <p>Kalau kamu menolak, data ini tidak dikirim dan game tetap berjalan penuh. Pilihan ini bisa diubah kapan saja di Setelan.</p>
+            <h3>Laporan error dan pengaturan jarak jauh</h3>
+            <p>Laporan error mengikuti pilihan yang sama. Kalau kamu mengizinkan data permainan dan game berhenti mendadak, Firebase Crashlytics mengirim laporan berisi jenis HP, versi Android, dan bagian kode yang bermasalah. Firebase Remote Config dipakai untuk menyesuaikan angka permainan, misalnya jumlah video per hari, dan membutuhkan nomor instalasi dari Firebase. Bagian ini tetap berjalan walau data permainan tidak diizinkan.</p>
+            <h3>Iklan</h3>
+            <p>Padifall hanya menampilkan video hadiah yang kamu pilih sendiri. Videonya disediakan lewat Unity LevelPlay, dengan jaringan iklan ironSource dan Unity Ads. Mereka dan mitranya bisa memakai ID iklan, alamat IP, perkiraan lokasi dari alamat IP, data perangkat, dan interaksi dengan iklan untuk menampilkan, mengukur, serta mencegah kecurangan iklan. Sebelum video pertama dimuat, game bertanya apakah iklannya boleh disesuaikan dengan minatmu. Jawabannya bisa diubah di Setelan. Cara Unity mengolah data dijelaskan di <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">kebijakan privasi Unity</a>. ID iklan bisa dihapus dari pengaturan Android.</p>
+            <p>Game tidak menampilkan iklan di Wilayah Ekonomi Eropa, Inggris, dan Swiss. Untuk mengetahuinya, game memeriksa kode negara dari jaringan, SIM, dan setelan HP, serta zona waktunya. Pemeriksaan ini terjadi di HP dan hasilnya tidak dikirim.</p>
+            <h3>Pembelian</h3>
+            <p>Pembayaran diproses Google Play. Kami tidak menerima nomor kartu atau data rekening. Game hanya memeriksa apakah Kartu Petani sudah dibeli.</p>
+            <h3>Pengingat</h3>
+            <p>Pengingat harian dibuat di HP dan hanya aktif kalau kamu memilih jamnya.</p>
+            <h3>Usia pemain</h3>
+            <p>Padifall ditujukan untuk pemain berusia 13 tahun ke atas.</p>
+            <h3>Menghapus data</h3>
+            <p>Buka Setelan di dalam game, lalu tekan pilihan untuk menghapus semua data. Progres di HP dan simpanan di Google Play Games terhapus, dan pengiriman data permainan berhenti. Kalau HP sedang offline, simpanan di Google Play Games dihapus saat game dibuka lagi dengan internet. Achievement tetap ada di akun Google Play Games dan bisa dihapus dari aplikasi Google Play Games. Menghapus aplikasi hanya menghapus data di HP. Untuk meminta penghapusan data permainan yang sudah terkirim, kirim email ke <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a>.</p>
+            <h3>Perubahan</h3>
+            <p>Kalau kebijakan ini berubah, isi dan tanggal di halaman ini ikut diperbarui.</p>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   if (app === 'Rak Rame') {
     return (
       <section className="active-view">
