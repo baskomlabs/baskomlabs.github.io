@@ -14,6 +14,7 @@ const POLICIES = [
   { app: 'Hadith Discovery', privacy: '/privacy-policy-hadithdiscovery' },
   { app: 'Copro', privacy: '/privacy-policy-copro', help: '/help-copro' },
   { app: 'Rak Rame', privacy: '/privacy-policy-rakrame' },
+  { app: 'Padifall', privacy: '/privacy-policy-padifall', tos: '/tos-padifall' },
 ];
 
 function Footer() {
