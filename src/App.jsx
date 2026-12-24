@@ -106,6 +106,7 @@ function App() {
               <Route path="/privacy-policy-hadithdiscovery" element={<PrivacyPolicy app="Hadith Discovery" />} />
               <Route path="/privacy-policy-jaganak" element={<PrivacyPolicy app="Jaganak" />} />
               <Route path="/privacy-policy-copro" element={<PrivacyPolicy app="Copro" />} />
+              <Route path="/privacy-policy-rakrame" element={<PrivacyPolicy app="Rak Rame" />} />
               <Route path="/help-copro" element={<CoproHelp />} />
               
               {/* Learning Routes */}

@@ -528,6 +528,14 @@ export const ROUTES = [
     desc_en: 'Privacy policy for Copro, office coffee pre-order with QRIS: what data it keeps, who processes it, and how to delete your account.',
   },
   {
+    path: '/privacy-policy-rakrame',
+    priority: 0.4,
+    title_id: `Kebijakan Privasi Rak Rame${L}`,
+    title_en: `Rak Rame Privacy Policy${L}`,
+    desc_id: 'Kebijakan privasi Rak Rame, game puzzle susun barang di warung: data yang dipakai, iklan, pembelian, dan cara menghapusnya.',
+    desc_en: 'Privacy policy for Rak Rame, a goods sorting puzzle set in a warung: what data it uses, ads, purchases, and how to delete it.',
+  },
+  {
     path: '/help-copro',
     priority: 0.3,
     title_id: `Bantuan Copro${L}`,
