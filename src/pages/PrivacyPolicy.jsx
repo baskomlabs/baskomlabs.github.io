@@ -99,8 +99,10 @@ function PrivacyPolicy({ app }) {
             <p>Rak Rame is a goods sorting puzzle game for Android, made by Baskom. This page explains what data the game uses, why, and how to delete it.</p>
             <h3>Stored on your phone</h3>
             <p>Levels, coins, stars, customer cards, and settings are stored on your phone. The game has no accounts and does not ask for your name, phone number, contacts, photos, or GPS location. If Android backup is on, Google may keep a copy of this data in your Google account.</p>
+            <h3>Google Play Games</h3>
+            <p>From version 1.1.0, if your phone is signed in to Google Play Games, the game saves your levels, stars, coins, cards, gifts, and streak to your own Google Play Games account and unlocks achievements. This keeps your progress when you change phones. We do not receive your name, email, or friends list, and your settings and consent choices are not saved there. The game is fully playable without Google Play Games. Google explains how it handles data in its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a>.</p>
             <h3>Gameplay data, only if you allow it</h3>
-            <p>After the first tutorial, the game asks whether it may send gameplay data. If you tap "Boleh" (allow), we receive events such as level started, level finished, number of moves, help used, and settings chosen. These come with a random number created by the game, the game version, Android version, memory size, and phone language. We use them to fix levels that are too hard. Google Analytics for Firebase processes this data.</p>
+            <p>After the first few levels, the game asks whether it may send gameplay data. If you tap "Boleh" (allow), we receive events such as level started, level finished, number of moves, help used, and settings chosen. These come with a random number created by the game, the game version, Android version, memory size, and phone language. We use them to fix levels that are too hard. Google Analytics for Firebase processes this data.</p>
             <p>If you tap "Tidak usah" (no thanks), this data is not sent and the full game still works. You can change this in Settings.</p>
             <h3>Crash reports and remote settings</h3>
             <p>Crash reports follow the same choice. If you allowed it and the game crashes, Firebase Crashlytics sends a report with your phone model, Android version, and the part of the code that failed. Firebase Remote Config is used to adjust game values and needs an installation ID from Firebase. This part runs even if gameplay data is not allowed.</p>
@@ -113,7 +115,7 @@ function PrivacyPolicy({ app }) {
             <h3>Player age</h3>
             <p>Rak Rame is meant for players aged 13 and over.</p>
             <h3>Deleting data</h3>
-            <p>Open Settings in the game and tap "Hapus semua data" (delete all data). Your progress on the phone is erased and gameplay data stops being sent. Uninstalling the app also removes the data on the phone. To ask us to delete gameplay data that was already sent, email <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a>.</p>
+            <p>Open Settings in the game and tap "Hapus semua data" (delete all data). Your progress on the phone and in Google Play Games is erased, and gameplay data stops being sent. If the phone is offline, the Google Play Games save is erased the next time the game opens with internet. Achievements stay in your Google Play Games account and can be deleted in the Google Play Games app. Uninstalling the app only removes the data on the phone. To ask us to delete gameplay data that was already sent, email <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a>.</p>
             <h3>Changes</h3>
             <p>If this policy changes, we update the text and date on this page.</p>
 
@@ -124,8 +126,10 @@ function PrivacyPolicy({ app }) {
             <p>Rak Rame adalah game puzzle susun barang untuk Android, dibuat oleh Baskom. Halaman ini menjelaskan data apa yang dipakai game, untuk apa, dan cara menghapusnya.</p>
             <h3>Yang tersimpan di HP kamu</h3>
             <p>Level, koin, bintang, kartu pelanggan, dan pengaturan disimpan di HP. Game ini tidak punya akun dan tidak meminta nama, nomor telepon, kontak, foto, atau lokasi GPS. Kalau cadangan Android aktif, Google bisa menyimpan salinan data ini di akun Google kamu.</p>
+            <h3>Google Play Games</h3>
+            <p>Mulai versi 1.1.0, kalau HP kamu masuk ke Google Play Games, game menyimpan level, bintang, koin, kartu, hadiah, dan streak ke akun Google Play Games milikmu, lalu membuka achievement. Gunanya supaya progresmu tetap ada saat ganti HP. Simpanan ini ada di akunmu sendiri. Kami tidak menerima nama, email, atau daftar temanmu, dan pengaturan serta pilihan izinmu tidak ikut disimpan di sana. Tanpa Google Play Games, game tetap bisa dimainkan penuh. Cara Google mengolah data dijelaskan di <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">kebijakan privasi Google</a>.</p>
             <h3>Data permainan, hanya kalau kamu mengizinkan</h3>
-            <p>Setelah latihan pertama, game bertanya apakah boleh mengirim data permainan. Kalau kamu menekan "Boleh", kami menerima kejadian seperti level mulai, level selesai, jumlah langkah, bantuan yang dipakai, dan pilihan pengaturan. Data ini disertai nomor acak yang dibuat game, versi game, versi Android, kapasitas memori, dan bahasa HP. Kami memakainya untuk memperbaiki level yang terlalu sulit. Pengolahnya Google Analytics for Firebase.</p>
+            <p>Setelah beberapa level pertama, game bertanya apakah boleh mengirim data permainan. Kalau kamu menekan "Boleh", kami menerima kejadian seperti level mulai, level selesai, jumlah langkah, bantuan yang dipakai, dan pilihan pengaturan. Data ini disertai nomor acak yang dibuat game, versi game, versi Android, kapasitas memori, dan bahasa HP. Kami memakainya untuk memperbaiki level yang terlalu sulit. Pengolahnya Google Analytics for Firebase.</p>
             <p>Kalau kamu menekan "Tidak usah", data ini tidak dikirim dan game tetap berjalan penuh. Pilihan ini bisa diubah di Pengaturan.</p>
             <h3>Laporan error dan pengaturan jarak jauh</h3>
             <p>Laporan error mengikuti pilihan yang sama. Kalau kamu menekan "Boleh" dan game berhenti mendadak, Firebase Crashlytics mengirim laporan berisi jenis HP, versi Android, dan bagian kode yang bermasalah. Firebase Remote Config dipakai untuk menyesuaikan angka permainan dan membutuhkan nomor instalasi dari Firebase. Bagian ini tetap berjalan walau data permainan tidak diizinkan.</p>
@@ -138,7 +142,7 @@ function PrivacyPolicy({ app }) {
             <h3>Usia pemain</h3>
             <p>Rak Rame ditujukan untuk pemain berusia 13 tahun ke atas.</p>
             <h3>Menghapus data</h3>
-            <p>Buka Pengaturan di dalam game, lalu tekan "Hapus semua data". Kemajuan bermain di HP terhapus dan pengiriman data permainan berhenti. Menghapus aplikasi juga menghapus data di HP. Untuk meminta penghapusan data permainan yang sudah terkirim, kirim email ke <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a>.</p>
+            <p>Buka Pengaturan di dalam game, lalu tekan "Hapus semua data". Progres di HP dan simpanan di Google Play Games terhapus, dan pengiriman data permainan berhenti. Kalau HP sedang offline, simpanan di Google Play Games dihapus saat game dibuka lagi dengan internet. Achievement tetap ada di akun Google Play Games dan bisa dihapus dari aplikasi Google Play Games. Menghapus aplikasi hanya menghapus data di HP. Untuk meminta penghapusan data permainan yang sudah terkirim, kirim email ke <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a>.</p>
             <h3>Perubahan</h3>
             <p>Kalau kebijakan ini berubah, isi dan tanggal di halaman ini ikut diperbarui.</p>
           </div>
