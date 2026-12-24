@@ -86,6 +86,67 @@ function PrivacyPolicy({ app }) {
     );
   }
 
+  if (app === 'Rak Rame') {
+    return (
+      <section className="active-view">
+        <div className="glass-card document-card">
+          <div className="card-header">
+            <h2>Privacy Policy - Rak Rame</h2>
+            <Link to="/" className="close-btn btn-secondary">Back to Home</Link>
+          </div>
+          <div className="document-content">
+            <p className="meta">Effective Date: December 25, 2026 · App ID id.baskom.rakrame · <a href="#id">Bahasa Indonesia ↓</a></p>
+            <p>Rak Rame is a goods sorting puzzle game for Android, made by Baskom. This page explains what data the game uses, why, and how to delete it.</p>
+            <h3>Stored on your phone</h3>
+            <p>Levels, coins, stars, customer cards, and settings are stored on your phone. The game has no accounts and does not ask for your name, phone number, contacts, photos, or GPS location. If Android backup is on, Google may keep a copy of this data in your Google account.</p>
+            <h3>Gameplay data, only if you allow it</h3>
+            <p>After the first tutorial, the game asks whether it may send gameplay data. If you tap "Boleh" (allow), we receive events such as level started, level finished, number of moves, help used, and settings chosen. These come with a random number created by the game, the game version, Android version, memory size, and phone language. We use them to fix levels that are too hard. Google Analytics for Firebase processes this data.</p>
+            <p>If you tap "Tidak usah" (no thanks), this data is not sent and the full game still works. You can change this in Settings.</p>
+            <h3>Crash reports and remote settings</h3>
+            <p>Crash reports follow the same choice. If you allowed it and the game crashes, Firebase Crashlytics sends a report with your phone model, Android version, and the part of the code that failed. Firebase Remote Config is used to adjust game values and needs an installation ID from Firebase. This part runs even if gameplay data is not allowed.</p>
+            <h3>Ads</h3>
+            <p>Rak Rame only shows reward videos that you choose to watch. They are served through Unity LevelPlay, with the ironSource and Unity Ads networks. They and their partners may use your advertising ID, IP address, approximate location from your IP address, device data, and interactions with ads to show and measure ads and to prevent ad fraud. Before the first video loads, the game asks whether ads may be tailored to your interests. You can change your answer in Settings. Unity explains how it handles data in its <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">privacy policy</a>. You can delete your advertising ID in Android settings.</p>
+            <h3>Purchases</h3>
+            <p>Google Play processes payments. We do not receive card numbers or bank details. The game only checks whether the Kartu Pelanggan Setia (loyal customer card) has been bought.</p>
+            <h3>Reminders</h3>
+            <p>Daily board reminders are created on your phone and are only on if you pick a time.</p>
+            <h3>Player age</h3>
+            <p>Rak Rame is meant for players aged 13 and over.</p>
+            <h3>Deleting data</h3>
+            <p>Open Settings in the game and tap "Hapus semua data" (delete all data). Your progress on the phone is erased and gameplay data stops being sent. Uninstalling the app also removes the data on the phone. To ask us to delete gameplay data that was already sent, email <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a>.</p>
+            <h3>Changes</h3>
+            <p>If this policy changes, we update the text and date on this page.</p>
+
+            <hr id="id" style={{ margin: '3rem 0', opacity: 0.2 }} />
+
+            <h3>Kebijakan Privasi Rak Rame (Bahasa Indonesia)</h3>
+            <p className="meta">Berlaku mulai 25 Desember 2026</p>
+            <p>Rak Rame adalah game puzzle susun barang untuk Android, dibuat oleh Baskom. Halaman ini menjelaskan data apa yang dipakai game, untuk apa, dan cara menghapusnya.</p>
+            <h3>Yang tersimpan di HP kamu</h3>
+            <p>Level, koin, bintang, kartu pelanggan, dan pengaturan disimpan di HP. Game ini tidak punya akun dan tidak meminta nama, nomor telepon, kontak, foto, atau lokasi GPS. Kalau cadangan Android aktif, Google bisa menyimpan salinan data ini di akun Google kamu.</p>
+            <h3>Data permainan, hanya kalau kamu mengizinkan</h3>
+            <p>Setelah latihan pertama, game bertanya apakah boleh mengirim data permainan. Kalau kamu menekan "Boleh", kami menerima kejadian seperti level mulai, level selesai, jumlah langkah, bantuan yang dipakai, dan pilihan pengaturan. Data ini disertai nomor acak yang dibuat game, versi game, versi Android, kapasitas memori, dan bahasa HP. Kami memakainya untuk memperbaiki level yang terlalu sulit. Pengolahnya Google Analytics for Firebase.</p>
+            <p>Kalau kamu menekan "Tidak usah", data ini tidak dikirim dan game tetap berjalan penuh. Pilihan ini bisa diubah di Pengaturan.</p>
+            <h3>Laporan error dan pengaturan jarak jauh</h3>
+            <p>Laporan error mengikuti pilihan yang sama. Kalau kamu menekan "Boleh" dan game berhenti mendadak, Firebase Crashlytics mengirim laporan berisi jenis HP, versi Android, dan bagian kode yang bermasalah. Firebase Remote Config dipakai untuk menyesuaikan angka permainan dan membutuhkan nomor instalasi dari Firebase. Bagian ini tetap berjalan walau data permainan tidak diizinkan.</p>
+            <h3>Iklan</h3>
+            <p>Rak Rame hanya menampilkan video hadiah yang kamu pilih sendiri. Videonya disediakan lewat Unity LevelPlay, dengan jaringan iklan ironSource dan Unity Ads. Mereka dan mitranya bisa memakai ID iklan, alamat IP, perkiraan lokasi dari alamat IP, data perangkat, dan interaksi dengan iklan untuk menampilkan, mengukur, serta mencegah kecurangan iklan. Sebelum video pertama dimuat, game bertanya apakah iklannya boleh disesuaikan dengan minatmu. Jawabannya bisa diubah di Pengaturan. Cara Unity mengolah data dijelaskan di <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">kebijakan privasi Unity</a>. ID iklan bisa dihapus dari pengaturan Android.</p>
+            <h3>Pembelian</h3>
+            <p>Pembayaran diproses Google Play. Kami tidak menerima nomor kartu atau data rekening. Game hanya memeriksa apakah Kartu Pelanggan Setia sudah dibeli.</p>
+            <h3>Pengingat</h3>
+            <p>Pengingat papan harian dibuat di HP dan hanya aktif kalau kamu memilih jamnya.</p>
+            <h3>Usia pemain</h3>
+            <p>Rak Rame ditujukan untuk pemain berusia 13 tahun ke atas.</p>
+            <h3>Menghapus data</h3>
+            <p>Buka Pengaturan di dalam game, lalu tekan "Hapus semua data". Kemajuan bermain di HP terhapus dan pengiriman data permainan berhenti. Menghapus aplikasi juga menghapus data di HP. Untuk meminta penghapusan data permainan yang sudah terkirim, kirim email ke <a href="mailto:baskomdevs@gmail.com">baskomdevs@gmail.com</a>.</p>
+            <h3>Perubahan</h3>
+            <p>Kalau kebijakan ini berubah, isi dan tanggal di halaman ini ikut diperbarui.</p>
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   if (app === 'Jaganak') {
     return (
       <section className="active-view">
