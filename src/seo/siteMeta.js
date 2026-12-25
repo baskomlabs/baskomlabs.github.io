@@ -102,6 +102,23 @@ export const APPS = [
     category: 'LifestyleApplication',
     desc: 'Build your family tree up to seven generations, with kinship terms worked out for you. On Android and as a web app.',
   },
+  {
+    name: 'Rak Rame',
+    short: 'Rak Rame',
+    playId: 'id.baskom.rakrame',
+    icon: '/apps/rakrame.png',
+    privacy: '/privacy-policy-rakrame',
+    category: 'GameApplication',
+    desc: 'A goods sorting puzzle set in an Indonesian corner shop, with customers who change the rules. No timer, plays offline.',
+  },
+  {
+    name: 'Padifall',
+    short: 'Padifall',
+    playId: 'id.baskom.padifall',
+    icon: '/apps/padifall.png',
+    category: 'GameApplication',
+    desc: 'A block puzzle on rice terraces: fill one terrace and its water flows down to harvest the next. No timer, plays offline.',
+  },
 ];
 
 /** The bare listing URL. Used in structured data, where it identifies the app. */

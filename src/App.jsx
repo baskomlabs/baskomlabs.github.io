@@ -38,7 +38,8 @@ const TradisiNUHikmah = lazy(() => import('./pages/learning/TradisiNUHikmah'));
 function useScrollReveal(pathname) {
   useEffect(() => {
     const observerOptions = {
-      threshold: 0.1,
+      // 0, not a ratio: the apps grid is taller than ten short phone screens.
+      threshold: 0,
       rootMargin: "0px 0px -50px 0px"
     };
 

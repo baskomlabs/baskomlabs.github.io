@@ -24,6 +24,8 @@
     "dev_profile_label": "See all apps",
     "dev_profile_cta": "All apps on Google Play",
     "dev_profile_desc": "All BaskomLabs apps in one place.",
+    "rakrame_desc": "A sorting puzzle set in an Indonesian corner shop. Group four of a kind while Bu Tuti haggles and Mas Dedi asks to pay later. No timer, plays offline.",
+    "padifall_desc": "A block puzzle on rice terraces. Fill one terrace and its water flows down to harvest the next one too. No timer, plays offline.",
     "qrstu_desc": "Scan a QRIS code, unpack what is inside it, and learn how it works.",
     "pembacakue_desc": "Check eMoney, Flazz, and other NFC card balances straight from your phone.",
     "yasintahlil_desc": "Yasin, Tahlil, Maulid & Sholawat in full. Works without an internet connection.",
@@ -84,10 +86,21 @@
     "coming_soon": "Coming soon, getting ready for release",
     "pwa_button": "Web App (PWA)",
     "new_release": "Just released: on Android and as a web app.",
+    "new_release_android": "Just released on Android.",
     "sanak_desc": "Build your family tree up to seven generations. Data stays on your device, with optional sync to your own Google Drive.",
     "salingbantu_desc": "Community crowdfunding to help pay electricity, water and internet bills for places of worship, foundations and people in need.",
     "masakini_desc": "Cook with what you have. Track your pantry and get meal ideas that fit your time, tools and portions. Offline, no account.",
     "tags": {
+      "rakrame": [
+        "Game",
+        "Puzzle",
+        "Offline"
+      ],
+      "padifall": [
+        "Game",
+        "Block Puzzle",
+        "Offline"
+      ],
       "qrstu": [
         "QRIS",
         "Scanner",

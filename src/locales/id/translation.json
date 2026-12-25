@@ -24,6 +24,8 @@
     "dev_profile_label": "Lihat semua",
     "dev_profile_cta": "Semua di Google Play",
     "dev_profile_desc": "Semua aplikasi BaskomLabs ada di sini.",
+    "rakrame_desc": "Game susun barang di warung. Kumpulkan empat barang yang sama sambil meladeni Bu Tuti yang nawar terus dan Mas Dedi yang mau ngutang. Tanpa batas waktu, bisa offline.",
+    "padifall_desc": "Game balok di sawah terasering. Isi satu teras sampai penuh, airnya turun dan ikut memanen teras di bawahnya. Tanpa batas waktu, bisa offline.",
     "qrstu_desc": "Scan kode QRIS, bongkar isi datanya, sekalian belajar cara kerjanya.",
     "pembacakue_desc": "Cek saldo eMoney, Flazz, dan kartu NFC lain langsung dari HP.",
     "yasintahlil_desc": "Yasin, Tahlil, Maulid & Sholawat lengkap, bisa dibuka tanpa internet.",
@@ -84,10 +86,21 @@
     "coming_soon": "Segera hadir, sedang disiapkan untuk rilis",
     "pwa_button": "Web App (PWA)",
     "new_release": "Baru rilis: tersedia di Android dan sebagai web app.",
+    "new_release_android": "Baru rilis di Android.",
     "sanak_desc": "Susun silsilah keluarga sampai tujuh turunan. Data tersimpan di perangkat, bisa disinkron ke Google Drive milikmu sendiri.",
     "salingbantu_desc": "Urun dana komunitas untuk membantu bayar tagihan listrik, air, dan internet tempat ibadah, yayasan, atau warga yang membutuhkan.",
     "masakini_desc": "Masak dari bahan yang ada. Catat stok dapur, dapatkan ide menu sesuai waktu, alat, dan porsi. Offline, tanpa akun.",
     "tags": {
+      "rakrame": [
+        "Game",
+        "Puzzle",
+        "Offline"
+      ],
+      "padifall": [
+        "Game",
+        "Block Puzzle",
+        "Offline"
+      ],
       "qrstu": [
         "QRIS",
         "Scanner",
