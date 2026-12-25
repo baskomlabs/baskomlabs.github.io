@@ -59,7 +59,7 @@ const PlayStoreButton = ({ url, webUrl, appName, pending = false, soon = false, 
           {t('home.pwa_button')}
         </a>
       )}
-      {isNew && <span className="playstore-pending-note">{t('home.new_release')}</span>}
+      {isNew && <span className="playstore-pending-note">{t(webUrl ? 'home.new_release' : 'home.new_release_android')}</span>}
     </div>
   );
 };

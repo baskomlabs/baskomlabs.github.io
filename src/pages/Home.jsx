@@ -13,6 +13,22 @@ const PLAY_DEV_URL = 'https://play.google.com/store/apps/dev?id=4678418670975116
 // Icons are the Play Store launcher icons, copied from each app's repo into public/apps.
 const APPS = [
   {
+    name: 'Rak Rame',
+    theme: 'rakrame',
+    descKey: 'home.rakrame_desc',
+    url: playInstallUrl('id.baskom.rakrame', 'home'),
+    icon: '/apps/rakrame.png',
+    isNew: true,
+  },
+  {
+    name: 'Padifall',
+    theme: 'padifall',
+    descKey: 'home.padifall_desc',
+    url: playInstallUrl('id.baskom.padifall', 'home'),
+    icon: '/apps/padifall.png',
+    isNew: true,
+  },
+  {
     name: 'QRSTU',
     theme: 'qrstu',
     descKey: 'home.qrstu_desc',

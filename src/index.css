@@ -442,6 +442,8 @@ a.lp-link:hover svg, .lp-tech-card:hover .lp-link svg { transform: translateX(4p
     transition: transform 0.14s ease, box-shadow 0.14s ease;
 }
 .lp-app:hover { transform: translateY(-2px); box-shadow: var(--sh-lg); }
+.lp-app--rakrame { --pop: var(--pop-coral); }
+.lp-app--padifall { --pop: var(--pop-green); }
 .lp-app--qrstu { --pop: var(--pop-yellow); }
 .lp-app--pembacakue { --pop: var(--pop-cyan); }
 .lp-app--yasintahlil { --pop: var(--pop-green); }
